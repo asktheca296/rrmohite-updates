@@ -1,13 +1,13 @@
 {
- "checked": "2026-11-28T17:37:08.777Z",
+ "checked": "2026-11-28T23:43:30.652Z",
  "sources": {
-  "Income Tax": {
+  "RBI": {
    "ok": true,
    "found": 10,
    "added": 0,
    "failures": 0
   },
-  "RBI": {
+  "Income Tax": {
    "ok": true,
    "found": 10,
    "added": 0,
@@ -15,19 +15,25 @@
   },
   "ICAI": {
    "ok": true,
-   "found": 11,
-   "added": 0,
+   "found": 12,
+   "added": 1,
    "failures": 0
   },
-  "NFRA": {
+  "SEBI": {
    "ok": true,
-   "found": 6,
+   "found": 7,
    "added": 0,
    "failures": 0
   },
   "IBBI": {
    "ok": true,
    "found": 1,
+   "added": 0,
+   "failures": 0
+  },
+  "NFRA": {
+   "ok": true,
+   "found": 6,
    "added": 0,
    "failures": 0
   },
@@ -43,11 +49,6 @@
    "added": 0,
    "failures": 0
   },
-  "SEBI": {
-   "ok": false,
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: www.sebi.gov.in:443, timeout: 10000ms))",
-   "failures": 1
-  },
   "GST": {
    "ok": true,
    "found": 1304,
@@ -62,6 +63,13 @@
   }
  },
  "items": [
+  {
+   "id": "109b787e9bee",
+   "source": "ICAI",
+   "date": "2026-11-28",
+   "text": "Illustrative Format of the Practitioner's Report on Independent Validation of the process adopted for implementation of Ind AS",
+   "url": "https://www.icai.org/post/asb-aasb-ivr"
+  },
   {
    "id": "812f3591a749",
    "source": "IFSCA",
