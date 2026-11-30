@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30T00:23:04.210Z",
+ "checked": "2026-11-30T13:50:50.198Z",
  "sources": {
   "Income Tax": {
    "ok": true,
@@ -10,24 +10,19 @@
   "RBI": {
    "ok": true,
    "found": 10,
-   "added": 0,
+   "added": 4,
    "failures": 0
   },
   "ICAI": {
    "ok": true,
-   "found": 12,
+   "found": 11,
    "added": 0,
    "failures": 0
   },
-  "IFSCA": {
-   "ok": false,
-   "error": "fetch failed (ENOTFOUND getaddrinfo ENOTFOUND ifsca.gov.in)",
-   "failures": 1
-  },
   "SEBI": {
    "ok": true,
-   "found": 7,
-   "added": 0,
+   "found": 8,
+   "added": 1,
    "failures": 0
   },
   "NFRA": {
@@ -48,6 +43,12 @@
    "added": 0,
    "failures": 0
   },
+  "IFSCA": {
+   "ok": true,
+   "found": 50,
+   "added": 0,
+   "failures": 0
+  },
   "GST": {
    "ok": true,
    "found": 1304,
@@ -62,6 +63,41 @@
   }
  },
  "items": [
+  {
+   "id": "801310d4b127",
+   "source": "RBI",
+   "date": "2026-11-30",
+   "text": "Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0"
+  },
+  {
+   "id": "90293064655c",
+   "source": "RBI",
+   "date": "2026-11-30",
+   "text": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13771&Mode=0"
+  },
+  {
+   "id": "c83f1f607117",
+   "source": "RBI",
+   "date": "2026-11-30",
+   "text": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0"
+  },
+  {
+   "id": "fe8652364d41",
+   "source": "RBI",
+   "date": "2026-11-30",
+   "text": "Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025)",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13770&Mode=0"
+  },
+  {
+   "id": "f6e83674da47",
+   "source": "SEBI",
+   "date": "2026-11-30",
+   "text": "Order in respect of Mr. Anil Gurjar in the matter of Unregistered Investment Adviser - Insight Research",
+   "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-respect-of-mr-anil-gurjar-in-the-matter-of-unregistered-investment-adviser-insight-research_105999.html"
+  },
   {
    "id": "109b787e9bee",
    "source": "ICAI",
@@ -439,13 +475,6 @@
    "date": "2026-11-11",
    "text": "Reporting requirement under Foreign Account Tax Compliance Act (FATCA) and Common Reporting Standard (CRS) revised through Income-Tax Act, 2025 read with Income-Tax Rules, 2026",
    "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/reporting-requirement-under-foreign-account-tax-compliance-act-fatca-and-common-reporting-standard-crs-revised-through-income-tax-act-2025-read-with-income-tax-rules-2026_105705.html"
-  },
-  {
-   "id": "290890495634",
-   "source": "SEBI",
-   "date": "2026-11-10",
-   "text": "Prohibitory Order No. 1583 of 2026 issued against CAT Technologies Limited associated with RC 4398 of 2021 in the matter of CAT Technologies Ltd.",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/prohibitory-order-no-1583-of-2026-issued-against-cat-technologies-limited-associated-with-rc-4398-of-2021-in-the-matter-of-cat-technologies-ltd-_105693.html"
   },
   {
    "id": "f590627fcacb",
