@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01T05:50:49.565Z",
+ "checked": "2026-12-02T02:47:01.336Z",
  "sources": {
   "Income Tax": {
    "ok": true,
@@ -9,19 +9,13 @@
   },
   "SEBI": {
    "ok": true,
-   "found": 8,
-   "added": 0,
+   "found": 6,
+   "added": 2,
    "failures": 0
   },
   "ICAI": {
    "ok": true,
    "found": 11,
-   "added": 0,
-   "failures": 0
-  },
-  "RBI": {
-   "ok": true,
-   "found": 10,
    "added": 0,
    "failures": 0
   },
@@ -34,6 +28,12 @@
   "NFRA": {
    "ok": true,
    "found": 6,
+   "added": 0,
+   "failures": 0
+  },
+  "RBI": {
+   "ok": true,
+   "found": 10,
    "added": 0,
    "failures": 0
   },
@@ -57,12 +57,40 @@
   },
   "Customs": {
    "ok": true,
-   "found": 3904,
-   "added": 0,
+   "found": 3906,
+   "added": 2,
    "failures": 0
   }
  },
  "items": [
+  {
+   "id": "7a41f0d75bbe",
+   "source": "Customs",
+   "date": "2026-12-01",
+   "text": "Circular 51/2026: Automation of AD Code account and Incentive Account Verification",
+   "url": "https://taxinformation.cbic.gov.in/"
+  },
+  {
+   "id": "b657070eb8e3",
+   "source": "Customs",
+   "date": "2026-12-01",
+   "text": "Notification 38/2026-Customs: Fish Harvested by Indian-Flagged Fishing Vessels (Beyond Territorial Waters of India) Rules, 2026",
+   "url": "https://taxinformation.cbic.gov.in/"
+  },
+  {
+   "id": "0322a5f8c7d0",
+   "source": "SEBI",
+   "date": "2026-12-01",
+   "text": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html"
+  },
+  {
+   "id": "e19bce3f0b73",
+   "source": "SEBI",
+   "date": "2026-12-01",
+   "text": "Shri Santosh Kumar Shukla takes charge as Executive Director, SEBI",
+   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/shri-santosh-kumar-shukla-takes-charge-as-executive-director-sebi_106020.html"
+  },
   {
    "id": "801310d4b127",
    "source": "RBI",
@@ -456,25 +484,11 @@
    "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=850da50e42b9c192894a42a7d2dee585&fileName=Circular_on_Format_for_reporting_of_non_compliance_s__12th_November_2026_20261112_0500.pdf&TitleName=Circular"
   },
   {
-   "id": "a2b7758e5b1e",
-   "source": "SEBI",
-   "date": "2026-11-12",
-   "text": "Niveshak Shivir to be held on November 17, 2026 at New Delhi",
-   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/niveshak-shivir-to-be-held-on-november-17-2026-at-new-delhi_105731.html"
-  },
-  {
    "id": "35ea2a3c55ad",
    "source": "RBI",
    "date": "2026-11-11",
    "text": "Reserve Bank of India (Domestic Money Transfer) Directions, 2026",
    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13752&Mode=0"
-  },
-  {
-   "id": "89d71e791e84",
-   "source": "SEBI",
-   "date": "2026-11-11",
-   "text": "Reporting requirement under Foreign Account Tax Compliance Act (FATCA) and Common Reporting Standard (CRS) revised through Income-Tax Act, 2025 read with Income-Tax Rules, 2026",
-   "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/reporting-requirement-under-foreign-account-tax-compliance-act-fatca-and-common-reporting-standard-crs-revised-through-income-tax-act-2025-read-with-income-tax-rules-2026_105705.html"
   },
   {
    "id": "f590627fcacb",
@@ -1177,25 +1191,11 @@
    "url": "https://irdai.gov.in/document-detail?documentId=9714307"
   },
   {
-   "id": "937e38ce69ec",
-   "source": "Customs",
-   "date": "2026-08-06",
-   "text": "Circular 35/2026: SOP for clearance of imported goods through Foreign Post Offices under the Postal Import Regulations, 2025 \").",
-   "url": "https://taxinformation.cbic.gov.in/"
-  },
-  {
    "id": "edad632cd0bc",
    "source": "IRDAI",
    "date": "2026-08-04",
    "text": "Circular on natural disaster affecting four districts of Assam",
    "url": "https://irdai.gov.in/document-detail?documentId=9706554"
-  },
-  {
-   "id": "9f5f8297fba6",
-   "source": "Customs",
-   "date": "2026-07-30",
-   "text": "Circular 34/2026: Automation of Refund Application and Processing for Courier lmports through Express Cargo Clearance System (ECCS)",
-   "url": "https://taxinformation.cbic.gov.in/"
   },
   {
    "id": "4cb24e007801",
