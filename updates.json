@@ -1,15 +1,9 @@
 {
- "checked": "2026-12-02T02:47:01.336Z",
+ "checked": "2026-12-03T02:29:28.181Z",
  "sources": {
   "Income Tax": {
    "ok": true,
    "found": 10,
-   "added": 0,
-   "failures": 0
-  },
-  "SEBI": {
-   "ok": true,
-   "found": 6,
    "added": 2,
    "failures": 0
   },
@@ -19,10 +13,16 @@
    "added": 0,
    "failures": 0
   },
-  "IBBI": {
+  "RBI": {
    "ok": true,
-   "found": 1,
+   "found": 10,
    "added": 0,
+   "failures": 0
+  },
+  "SEBI": {
+   "ok": true,
+   "found": 6,
+   "added": 1,
    "failures": 0
   },
   "NFRA": {
@@ -31,10 +31,10 @@
    "added": 0,
    "failures": 0
   },
-  "RBI": {
+  "IBBI": {
    "ok": true,
-   "found": 10,
-   "added": 0,
+   "found": 2,
+   "added": 1,
    "failures": 0
   },
   "IRDAI": {
@@ -58,11 +58,25 @@
   "Customs": {
    "ok": true,
    "found": 3906,
-   "added": 2,
+   "added": 0,
    "failures": 0
   }
  },
  "items": [
+  {
+   "id": "10016f00bd94",
+   "source": "IBBI",
+   "date": "2026-12-02",
+   "text": "Recruitment of Managing Director-IIIPI",
+   "url": "https://ibbi.gov.in/uploads/whatsnew/91f3537ce5dd8d99dfb6902bf11653f1.pdf"
+  },
+  {
+   "id": "92cff1d10c45",
+   "source": "SEBI",
+   "date": "2026-12-02",
+   "text": "Advisory regarding Investment in Unregulated Products, including Foreign Securities",
+   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/advisory-regarding-investment-in-unregulated-products-including-foreign-securities_106036.html"
+  },
   {
    "id": "7a41f0d75bbe",
    "source": "Customs",
@@ -90,6 +104,13 @@
    "date": "2026-12-01",
    "text": "Shri Santosh Kumar Shukla takes charge as Executive Director, SEBI",
    "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/shri-santosh-kumar-shukla-takes-charge-as-executive-director-sebi_106020.html"
+  },
+  {
+   "id": "839454bacd32",
+   "source": "Income Tax",
+   "date": "2026-11-30",
+   "text": "CBDT has notified Form No. 180A for the New Development Bank (NDB) to furnish annual information for claiming exemption under Schedule VII [Table: Sl. No. 49] of the Income-tax Act, 2025, vide Notification No. 155/2026 dated 27 November 2026, by inserting Rule 288A in the Income-tax Rules, 2026, with effect from the date of publication in the Official Gazette.",
+   "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-155-2026.pdf"
   },
   {
    "id": "801310d4b127",
@@ -139,6 +160,13 @@
    "date": "2026-11-27",
    "text": "Circular: Guidelines on critical issues to be discussed during the meetings of Public Interest Directors of the Market Infrastructure Institutions",
    "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=fc2cfb582037f82d92801abc771712f1&fileName=Guidelines_on_critical_issues_to_be_discussed_during_the_meetings_of_Public_Interest_Directors_of_the_Market_Infrastructure_Institutions_20261127_1226.pdf&TitleName=Circular"
+  },
+  {
+   "id": "718f8c13bcb4",
+   "source": "Income Tax",
+   "date": "2026-11-27",
+   "text": "CBDT has notified a transfer pricing tolerance range of 1% for wholesale trading and 3% for all other cases for Assessment Year 2026-27, vide Notification No. 153/2026 dated 25 November 2026, under the Income-tax (Removal of Difficulties) Order, 2026, with retrospective applicability to the tax year ending 31 March 2026.",
+   "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-no-153-2026.pdf"
   },
   {
    "id": "39845e307ea2",
@@ -461,13 +489,6 @@
    "date": "2026-11-13",
    "text": "General Remittance Order dated November 13, 2026 issued against Shreyanse Finance Ltd under RC No. 7708 of 2024 in the matter of Arvind Remedies Ltd.",
    "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/general-remittance-order-dated-november-13-2026-issued-against-shreyanse-finance-ltd-under-rc-no-7708-of-2024-in-the-matter-of-arvind-remedies-ltd-_105767.html"
-  },
-  {
-   "id": "cca3d9c5fb2a",
-   "source": "SEBI",
-   "date": "2026-11-13",
-   "text": "General Remittance Order dated November 13, 2026 issued against Solomon Y under RC No. 7706 of 2024 in the matter of Arvind Remedies Ltd.",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/general-remittance-order-dated-november-13-2026-issued-against-solomon-y-under-rc-no-7706-of-2024-in-the-matter-of-arvind-remedies-ltd-_105763.html"
   },
   {
    "id": "524ef161dd7d",
