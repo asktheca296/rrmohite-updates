@@ -1,10 +1,22 @@
 {
- "checked": "2026-12-04T04:26:06.769Z",
+ "checked": "2026-12-04T14:57:05.284Z",
  "sources": {
   "Income Tax": {
    "ok": true,
    "found": 10,
-   "added": 0,
+   "added": 1,
+   "failures": 0
+  },
+  "RBI": {
+   "ok": true,
+   "found": 10,
+   "added": 5,
+   "failures": 0
+  },
+  "SEBI": {
+   "ok": true,
+   "found": 9,
+   "added": 2,
    "failures": 0
   },
   "ICAI": {
@@ -13,10 +25,10 @@
    "added": 0,
    "failures": 0
   },
-  "SEBI": {
+  "IBBI": {
    "ok": true,
-   "found": 9,
-   "added": 6,
+   "found": 4,
+   "added": 1,
    "failures": 0
   },
   "NFRA": {
@@ -25,28 +37,16 @@
    "added": 0,
    "failures": 0
   },
-  "IBBI": {
-   "ok": true,
-   "found": 3,
-   "added": 1,
-   "failures": 0
-  },
   "IRDAI": {
    "ok": true,
    "found": 20,
-   "added": 20,
+   "added": 0,
    "failures": 0
   },
   "IFSCA": {
    "ok": true,
    "found": 50,
    "added": 0,
-   "failures": 0
-  },
-  "RBI": {
-   "ok": true,
-   "found": 10,
-   "added": 2,
    "failures": 0
   },
   "GST": {
@@ -58,11 +58,74 @@
   "Customs": {
    "ok": true,
    "found": 3907,
-   "added": 1,
+   "added": 0,
    "failures": 0
   }
  },
  "items": [
+  {
+   "id": "cdbb03b00d56",
+   "source": "IBBI",
+   "date": "2026-12-04",
+   "text": "Panel of Insolvency Professionals Guidelines, 2026.",
+   "url": "https://ibbi.gov.in/uploads/whatsnew/770332352332424054a8075740dd9f35.pdf"
+  },
+  {
+   "id": "c68c5ccf61d2",
+   "source": "Income Tax",
+   "date": "2026-12-04",
+   "text": "CBDT has notified Form No. 173B for non-residents to furnish annual information for claiming exemption under Schedule IV [Table: Sl. No. 13B] of the Income-tax Act, 2025, vide Notification No. 156/2026 dated 30 November 2026, by inserting Rule 281B in the Income-tax Rules, 2026, with effect from the date of publication in the Official Gazette.",
+   "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-156-2026.pdf"
+  },
+  {
+   "id": "11a3b9f5f928",
+   "source": "RBI",
+   "date": "2026-12-04",
+   "text": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0"
+  },
+  {
+   "id": "388d2a4aec7f",
+   "source": "RBI",
+   "date": "2026-12-04",
+   "text": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0"
+  },
+  {
+   "id": "5ea42572f7b9",
+   "source": "RBI",
+   "date": "2026-12-04",
+   "text": "Liquidity Adjustment Facility- Change in rates",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&Mode=0"
+  },
+  {
+   "id": "8a00a5284b4b",
+   "source": "RBI",
+   "date": "2026-12-04",
+   "text": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0"
+  },
+  {
+   "id": "dc5c0151273d",
+   "source": "RBI",
+   "date": "2026-12-04",
+   "text": "Standing Liquidity Facility for Primary Dealers",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0"
+  },
+  {
+   "id": "1cddb7301457",
+   "source": "SEBI",
+   "date": "2026-12-04",
+   "text": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI v. Avadhut Sathe Trading Academy Pvt. Ltd. & Anr. (Special Case 1376/2026)",
+   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html"
+  },
+  {
+   "id": "fd31c66b1638",
+   "source": "SEBI",
+   "date": "2026-12-04",
+   "text": "Conviction by the Special Court in the prosecution case SEBI vs. Four Season Farms Ltd. and Others (SEBI Spl Case No. 428/ 2014)",
+   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html"
+  },
   {
    "id": "aefb34472bd1",
    "source": "IBBI",
@@ -505,20 +568,6 @@
    "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/general-remittance-order-dated-november-13-2026-issued-against-s-sengolancy-beaula-under-rc-no-7711-of-2024-in-the-matter-of-arvind-remedies-ltd-_105770.html"
   },
   {
-   "id": "2262eced5246",
-   "source": "SEBI",
-   "date": "2026-11-13",
-   "text": "General Remittance Order dated November 13, 2026 issued against Raja P under RC No. 7704 of 2024 in the matter of Arvind Remedies Ltd.",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/general-remittance-order-dated-november-13-2026-issued-against-raja-p-under-rc-no-7704-of-2024-in-the-matter-of-arvind-remedies-ltd-_105761.html"
-  },
-  {
-   "id": "31c4b223e422",
-   "source": "SEBI",
-   "date": "2026-11-13",
-   "text": "General Remittance Order dated November 13, 2026 issued against Subhalakshmi M S under RC No. 7712 of 2024 in the matter of Arvind Remedies Ltd.",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/general-remittance-order-dated-november-13-2026-issued-against-subhalakshmi-m-s-under-rc-no-7712-of-2024-in-the-matter-of-arvind-remedies-ltd-_105772.html"
-  },
-  {
    "id": "524ef161dd7d",
    "source": "IFSCA",
    "date": "2026-11-12",
@@ -533,25 +582,11 @@
    "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=850da50e42b9c192894a42a7d2dee585&fileName=Circular_on_Format_for_reporting_of_non_compliance_s__12th_November_2026_20261112_0500.pdf&TitleName=Circular"
   },
   {
-   "id": "35ea2a3c55ad",
-   "source": "RBI",
-   "date": "2026-11-11",
-   "text": "Reserve Bank of India (Domestic Money Transfer) Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13752&Mode=0"
-  },
-  {
    "id": "f590627fcacb",
    "source": "Income Tax",
    "date": "2026-11-06",
    "text": "CBDT has notified that no tax shall be deducted on dividend income paid by an International Financial Services Centre (IFSC) unit engaged in aircraft leasing to another IFSC unit engaged in aircraft leasing, subject to furnishing the prescribed Form No. 1(N), vide Notification No. 141/2026 dated 4 November 2026, with effect from 1 April 2026, under the Income-tax Act, 2025.",
    "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-141-2026.pdf"
-  },
-  {
-   "id": "bdaa121acd41",
-   "source": "RBI",
-   "date": "2026-11-05",
-   "text": "Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13751&Mode=0"
   },
   {
    "id": "b56ec787ca07",
@@ -594,13 +629,6 @@
    "date": "2026-11-03",
    "text": "Four Layer Structure-Motor Insurance Policy",
    "url": "https://irdai.gov.in/document-detail?documentId=9987995"
-  },
-  {
-   "id": "6993a38be937",
-   "source": "RBI",
-   "date": "2026-11-03",
-   "text": "Foreign Exchange Management (Export and Import of Goods and Services) (Second Amendment) Regulations, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13750&Mode=0"
   },
   {
    "id": "4e5b6896b7e8",
@@ -869,13 +897,6 @@
    "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-10/Notification-no-137-2026.pdf"
   },
   {
-   "id": "b2a7237655b9",
-   "source": "RBI",
-   "date": "2026-10-27",
-   "text": "Re-organisation of districts in the NCT of Delhi – Assignment and Review of Lead Bank Responsibility",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13746&Mode=0"
-  },
-  {
    "id": "9dd096a3de7f",
    "source": "IFSCA",
    "date": "2026-10-26",
@@ -888,13 +909,6 @@
    "date": "2026-10-26",
    "text": "Circular: Guidelines for the handling applications for GST registration – reg",
    "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=850da50e42b9c192894a42a7d2ca34ff&fileName=Circular_No_257_03_2026__1__20261104_1149.pdf&TitleName=Circular"
-  },
-  {
-   "id": "5e1b49c5d6ac",
-   "source": "RBI",
-   "date": "2026-10-23",
-   "text": "Delegation of Compounding of certain Contraventions under FEMA, 1999 to Regional Offices of the Reserve Bank",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13745&Mode=0"
   },
   {
    "id": "5a1dda1d8a4e",
