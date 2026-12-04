@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-03T02:29:28.181Z",
+ "checked": "2026-12-04T04:26:06.769Z",
  "sources": {
   "Income Tax": {
    "ok": true,
    "found": 10,
-   "added": 2,
+   "added": 0,
    "failures": 0
   },
   "ICAI": {
@@ -13,16 +13,10 @@
    "added": 0,
    "failures": 0
   },
-  "RBI": {
-   "ok": true,
-   "found": 10,
-   "added": 0,
-   "failures": 0
-  },
   "SEBI": {
    "ok": true,
-   "found": 6,
-   "added": 1,
+   "found": 9,
+   "added": 6,
    "failures": 0
   },
   "NFRA": {
@@ -33,20 +27,26 @@
   },
   "IBBI": {
    "ok": true,
-   "found": 2,
+   "found": 3,
    "added": 1,
    "failures": 0
   },
   "IRDAI": {
    "ok": true,
    "found": 20,
-   "added": 0,
+   "added": 20,
    "failures": 0
   },
   "IFSCA": {
    "ok": true,
    "found": 50,
    "added": 0,
+   "failures": 0
+  },
+  "RBI": {
+   "ok": true,
+   "found": 10,
+   "added": 2,
    "failures": 0
   },
   "GST": {
@@ -57,12 +57,82 @@
   },
   "Customs": {
    "ok": true,
-   "found": 3906,
-   "added": 0,
+   "found": 3907,
+   "added": 1,
    "failures": 0
   }
  },
  "items": [
+  {
+   "id": "aefb34472bd1",
+   "source": "IBBI",
+   "date": "2026-12-03",
+   "text": "Appointment of Shri Rahul Madan as Chairperson of Insolvency and Bankruptcy Board of India.",
+   "url": "https://ibbi.gov.in/uploads/whatsnew/ae9ad38339398c89672318fd5cbc72cb.pdf"
+  },
+  {
+   "id": "3859b914d883",
+   "source": "RBI",
+   "date": "2026-12-03",
+   "text": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0"
+  },
+  {
+   "id": "d8bbf55d966d",
+   "source": "RBI",
+   "date": "2026-12-03",
+   "text": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0"
+  },
+  {
+   "id": "0290562378e0",
+   "source": "SEBI",
+   "date": "2026-12-03",
+   "text": "General Remittance Order dated December 03, 2026 against Jalaj Agrawal (PAN: AUDPA0226H) in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited under RC No. 9304 of 2026",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-jalaj-agrawal-pan-audpa0226h-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-rc-no-93-_106046.html"
+  },
+  {
+   "id": "05a705ec21de",
+   "source": "SEBI",
+   "date": "2026-12-03",
+   "text": "Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs)",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/additional-measures-to-strengthen-business-continuity-plan-bcp-and-disaster-recovery-dr-of-market-infrastructure-institutions-miis-_83903.html"
+  },
+  {
+   "id": "1aa25569d73e",
+   "source": "SEBI",
+   "date": "2026-12-03",
+   "text": "General Remittance Order dated December 03, 2026 against Manish Mishra (PAN: AMPPM6823L) and Aahuti Rasik Mistry (PAN: AMPPM6823L) jointly and severally in the matter of Sadhna Broadcast Limited under RC No. 9300 of 2026",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html"
+  },
+  {
+   "id": "4c4d973e8e63",
+   "source": "SEBI",
+   "date": "2026-12-03",
+   "text": "Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-threshold-for-unitholder-approval-for-conversion-of-private-listed-invit-into-public-invit-and-review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-invits_84285.html"
+  },
+  {
+   "id": "4f5536b6eaa8",
+   "source": "SEBI",
+   "date": "2026-12-03",
+   "text": "Order in respect of Ms. Manju Shivkrishna Damani in the matter of Brightcom Group Limited",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-ms-manju-shivkrishna-damani-in-the-matter-of-brightcom-group-limited_106050.html"
+  },
+  {
+   "id": "94145c33acec",
+   "source": "SEBI",
+   "date": "2026-12-03",
+   "text": "Review of Framework related to exit offer in case of change in sponsor for REITs",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html"
+  },
+  {
+   "id": "95d5d9e628b4",
+   "source": "Customs",
+   "date": "2026-12-02",
+   "text": "Circular 52/2026: Implementation of Fish harvested by Indian-Flagged Fishing Vessels (Beyond Territorial Waters of India) Rules, 2026 and Fish harvested by Indian-Flagged Fishing Vessels (Beyond Territorial Waters of India) Regulations, 2026",
+   "url": "https://taxinformation.cbic.gov.in/"
+  },
   {
    "id": "10016f00bd94",
    "source": "IBBI",
@@ -449,48 +519,6 @@
    "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/general-remittance-order-dated-november-13-2026-issued-against-subhalakshmi-m-s-under-rc-no-7712-of-2024-in-the-matter-of-arvind-remedies-ltd-_105772.html"
   },
   {
-   "id": "40f7ae535905",
-   "source": "SEBI",
-   "date": "2026-11-13",
-   "text": "General Remittance Order dated November 13, 2026 issued against Murali Prakash Naidu under RC No. 7707 of 2024 in the matter of Arvind Remedies Ltd",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/general-remittance-order-dated-november-13-2026-issued-against-murali-prakash-naidu-under-rc-no-7707-of-2024-in-the-matter-of-arvind-remedies-ltd_105765.html"
-  },
-  {
-   "id": "4bc9b568de6b",
-   "source": "SEBI",
-   "date": "2026-11-13",
-   "text": "General Remittance Order dated November 13, 2026 issued against S Nagarajan under RC No. 7696 of 2024 in the matter of Arvind Remedies Ltd.",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/general-remittance-order-dated-november-13-2026-issued-against-s-nagarajan-under-rc-no-7696-of-2024-in-the-matter-of-arvind-remedies-ltd-_105755.html"
-  },
-  {
-   "id": "99661a8c2ad0",
-   "source": "SEBI",
-   "date": "2026-11-13",
-   "text": "General Remittance Order dated November 13, 2026 issued against Varalakshmi P under RC No. 7695 of 2024 in the matter of Arvind Remedies Ltd.",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/general-remittance-order-dated-november-13-2026-issued-against-varalakshmi-p-under-rc-no-7695-of-2024-in-the-matter-of-arvind-remedies-ltd-_105753.html"
-  },
-  {
-   "id": "9f4f10890d43",
-   "source": "SEBI",
-   "date": "2026-11-13",
-   "text": "General Remittance Order dated November 13, 2026 issued against K Manikandan under RC No. 7698 of 2024 in the matter of Arvind Remedies Ltd.",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/general-remittance-order-dated-november-13-2026-issued-against-k-manikandan-under-rc-no-7698-of-2024-in-the-matter-of-arvind-remedies-ltd-_105757.html"
-  },
-  {
-   "id": "ab7fff6bcbe3",
-   "source": "SEBI",
-   "date": "2026-11-13",
-   "text": "General Remittance Order dated November 13, 2026 issued against M Sethujanani under RC No. 7709 of 2024 in the matter of Arvind Remedies Ltd.",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/general-remittance-order-dated-november-13-2026-issued-against-m-sethujanani-under-rc-no-7709-of-2024-in-the-matter-of-arvind-remedies-ltd-_105769.html"
-  },
-  {
-   "id": "bc7ecbed3914",
-   "source": "SEBI",
-   "date": "2026-11-13",
-   "text": "General Remittance Order dated November 13, 2026 issued against Shreyanse Finance Ltd under RC No. 7708 of 2024 in the matter of Arvind Remedies Ltd.",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/general-remittance-order-dated-november-13-2026-issued-against-shreyanse-finance-ltd-under-rc-no-7708-of-2024-in-the-matter-of-arvind-remedies-ltd-_105767.html"
-  },
-  {
    "id": "524ef161dd7d",
    "source": "IFSCA",
    "date": "2026-11-12",
@@ -869,20 +897,6 @@
    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13745&Mode=0"
   },
   {
-   "id": "d4fd6f50842e",
-   "source": "RBI",
-   "date": "2026-10-23",
-   "text": "Reserve Bank of India (Commercial Banks – Prudential Norms on Capital Adequacy) Eleventh Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13743&Mode=0"
-  },
-  {
-   "id": "f83b75d25700",
-   "source": "RBI",
-   "date": "2026-10-23",
-   "text": "Reserve Bank of India (Commercial Banks – Forthcoming Instructions) Second Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13744&Mode=0"
-  },
-  {
    "id": "5a1dda1d8a4e",
    "source": "Customs",
    "date": "2026-10-22",
@@ -1198,13 +1212,6 @@
    "url": "https://taxinformation.cbic.gov.in/"
   },
   {
-   "id": "6fbd1c592c3f",
-   "source": "Customs",
-   "date": "2026-08-20",
-   "text": "Circular 36/2026: Return of export cargo from international waters due to closure of the Strait of Hormuz- Section 143AAof the Customs Act, 1962",
-   "url": "https://taxinformation.cbic.gov.in/"
-  },
-  {
    "id": "d94dbd66f92c",
    "source": "IRDAI",
    "date": "2026-08-07",
@@ -1336,6 +1343,41 @@
    "date": "2022-10-20",
    "text": "Non-Accrual of interest on borrowings by the companies in violation of Indian Accounting Standards",
    "url": "https://cdnbbsr.s3waas.gov.in/s3e2ad76f2326fbc6b56a45a56c59fafdb/uploads/2023/02/2023020650.pdf"
+  },
+  {
+   "id": "fae45628854c",
+   "source": "IRDAI",
+   "date": "2021-05-28",
+   "text": "Guidelines on settlement of Life Insurance Claims to the victims of Cyclone, May 2021",
+   "url": "https://irdai.gov.in/document-detail?documentId=822494"
+  },
+  {
+   "id": "aeb789558270",
+   "source": "IRDAI",
+   "date": "2020-09-25",
+   "text": "Commercial P, Sep 2020",
+   "url": "https://irdai.gov.in/document-detail?documentId=822416"
+  },
+  {
+   "id": "2e6d4d0f1b79",
+   "source": "IRDAI",
+   "date": "2020-01-21",
+   "text": "Implementation of Ind AS in the Insurance Sector., Jan 2020",
+   "url": "https://irdai.gov.in/document-detail?documentId=848579"
+  },
+  {
+   "id": "2ce0bf6fd353",
+   "source": "IRDAI",
+   "date": "2019-10-17",
+   "text": "Master Circular on Insurance Advertisements, Oct 2019",
+   "url": "https://irdai.gov.in/document-detail?documentId=848566"
+  },
+  {
+   "id": "f66b4b2ae2ac",
+   "source": "IRDAI",
+   "date": "2019-08-15",
+   "text": "Guidelines on settlement of Life Insurance Claims to the victims of recent, Aug 2019",
+   "url": "https://irdai.gov.in/document-detail?documentId=822338"
   }
  ]
 }
