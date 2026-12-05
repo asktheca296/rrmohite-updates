@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T22:33:28.702Z",
+ "checked": "2026-12-05T07:55:45.222Z",
  "sources": {
   "Income Tax": {
    "ok": true,
@@ -31,9 +31,9 @@
    "added": 0,
    "failures": 0
   },
-  "IRDAI": {
+  "IBBI": {
    "ok": true,
-   "found": 20,
+   "found": 4,
    "added": 0,
    "failures": 0
   },
@@ -43,11 +43,10 @@
    "added": 0,
    "failures": 0
   },
-  "IBBI": {
-   "ok": true,
-   "found": 4,
-   "added": 0,
-   "failures": 0
+  "IRDAI": {
+   "ok": false,
+   "error": "https://irdai.gov.in/circulars: HTTP 504",
+   "failures": 1
   },
   "GST": {
    "ok": true,
