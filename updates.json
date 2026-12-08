@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T04:26:36.648Z",
+ "checked": "2026-12-08T18:38:21.016Z",
  "sources": {
   "Income Tax": {
    "ok": true,
@@ -7,27 +7,26 @@
    "added": 0,
    "failures": 0
   },
-  "ICAI": {
+  "NFRA": {
+   "ok": false,
+   "error": "fetch failed (ENOTFOUND getaddrinfo ENOTFOUND nfra.gov.in)",
+   "failures": 1
+  },
+  "SEBI": {
    "ok": true,
-   "found": 12,
-   "added": 0,
+   "found": 6,
+   "added": 2,
    "failures": 0
   },
   "RBI": {
    "ok": true,
    "found": 10,
-   "added": 1,
-   "failures": 0
-  },
-  "NFRA": {
-   "ok": true,
-   "found": 6,
    "added": 0,
    "failures": 0
   },
-  "SEBI": {
+  "ICAI": {
    "ok": true,
-   "found": 7,
+   "found": 11,
    "added": 0,
    "failures": 0
   },
@@ -69,6 +68,20 @@
    "date": "2026-12-08",
    "text": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0"
+  },
+  {
+   "id": "18ded0306b55",
+   "source": "SEBI",
+   "date": "2026-12-08",
+   "text": "SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert",
+   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html"
+  },
+  {
+   "id": "b63dec2f8801",
+   "source": "SEBI",
+   "date": "2026-12-08",
+   "text": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
+   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html"
   },
   {
    "id": "d6376b5d7831",
@@ -582,13 +595,6 @@
    "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/sebi-constitutes-a-sub-group-of-pmac-to-review-specified-provisions-of-the-sebi-icdr-regulations-2018_105790.html"
   },
   {
-   "id": "23f1ff97b766",
-   "source": "SEBI",
-   "date": "2026-11-15",
-   "text": "Inauguration of SEBI’s Pavilion at the IITF, 2026 by Chairman, SEBI",
-   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/inauguration-of-sebi-s-pavilion-at-the-iitf-2026-by-chairman-sebi_105775.html"
-  },
-  {
    "id": "4948044d8ac4",
    "source": "ICAI",
    "date": "2026-11-14",
@@ -601,13 +607,6 @@
    "date": "2026-11-13",
    "text": "Notification 36/2026-Customs: Notification No. 36/2026-Customs dated 13th November, 2026.",
    "url": "https://taxinformation.cbic.gov.in/"
-  },
-  {
-   "id": "14d068110f3b",
-   "source": "SEBI",
-   "date": "2026-11-13",
-   "text": "General Remittance Order dated November 13, 2026 issued against M Sasikala under RC No.7699 of 2024 in the matter of Arvind Remedies Ltd.",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/general-remittance-order-dated-november-13-2026-issued-against-m-sasikala-under-rc-no-7699-of-2024-in-the-matter-of-arvind-remedies-ltd-_105759.html"
   },
   {
    "id": "524ef161dd7d",
