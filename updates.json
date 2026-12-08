@@ -1,25 +1,19 @@
 {
- "checked": "2026-12-07T13:39:04.710Z",
+ "checked": "2026-12-08T04:26:36.648Z",
  "sources": {
   "Income Tax": {
-   "ok": true,
-   "found": 10,
-   "added": 3,
-   "failures": 0
-  },
-  "ICAI": {
-   "ok": true,
-   "found": 12,
-   "added": 1,
-   "failures": 0
-  },
-  "RBI": {
    "ok": true,
    "found": 10,
    "added": 0,
    "failures": 0
   },
-  "SEBI": {
+  "ICAI": {
+   "ok": true,
+   "found": 12,
+   "added": 0,
+   "failures": 0
+  },
+  "RBI": {
    "ok": true,
    "found": 10,
    "added": 1,
@@ -28,6 +22,12 @@
   "NFRA": {
    "ok": true,
    "found": 6,
+   "added": 0,
+   "failures": 0
+  },
+  "SEBI": {
+   "ok": true,
+   "found": 7,
    "added": 0,
    "failures": 0
   },
@@ -58,11 +58,18 @@
   "Customs": {
    "ok": true,
    "found": 3909,
-   "added": 2,
+   "added": 0,
    "failures": 0
   }
  },
  "items": [
+  {
+   "id": "e0092ba46202",
+   "source": "RBI",
+   "date": "2026-12-08",
+   "text": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0"
+  },
   {
    "id": "d6376b5d7831",
    "source": "ICAI",
@@ -517,13 +524,6 @@
    "date": "2026-11-23",
    "text": "Reserve Bank of India (Small Finance Banks - Securitisation Transactions) Amendment Directions, 2026",
    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13754&Mode=0"
-  },
-  {
-   "id": "f918205627fe",
-   "source": "RBI",
-   "date": "2026-11-23",
-   "text": "Reserve Bank of India (Commercial Banks - Securitisation Transactions) Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13753&Mode=0"
   },
   {
    "id": "3d52241e5a48",
