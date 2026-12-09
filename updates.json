@@ -1,16 +1,10 @@
 {
- "checked": "2026-12-09T05:52:05.127Z",
+ "checked": "2026-12-09T21:11:48.666Z",
  "sources": {
   "Income Tax": {
    "ok": true,
    "found": 10,
-   "added": 0,
-   "failures": 0
-  },
-  "RBI": {
-   "ok": true,
-   "found": 10,
-   "added": 0,
+   "added": 6,
    "failures": 0
   },
   "ICAI": {
@@ -22,6 +16,12 @@
   "SEBI": {
    "ok": true,
    "found": 6,
+   "added": 1,
+   "failures": 0
+  },
+  "RBI": {
+   "ok": true,
+   "found": 10,
    "added": 0,
    "failures": 0
   },
@@ -31,19 +31,21 @@
    "added": 0,
    "failures": 0
   },
+  "NFRA": {
+   "ok": true,
+   "found": 6,
+   "added": 0,
+   "failures": 0
+  },
+  "IFSCA": {
+   "ok": true,
+   "found": 50,
+   "added": 0,
+   "failures": 0
+  },
   "IRDAI": {
    "ok": false,
    "error": "https://irdai.gov.in/circulars: HTTP 504",
-   "failures": 1
-  },
-  "IFSCA": {
-   "ok": false,
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: ifsca.gov.in:443, timeout: 10000ms))",
-   "failures": 1
-  },
-  "NFRA": {
-   "ok": false,
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: nfra.gov.in:443, timeout: 10000ms))",
    "failures": 2
   },
   "GST": {
@@ -60,6 +62,13 @@
   }
  },
  "items": [
+  {
+   "id": "af3c2661b492",
+   "source": "SEBI",
+   "date": "2026-12-09",
+   "text": "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.",
+   "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf"
+  },
   {
    "id": "e0092ba46202",
    "source": "RBI",
@@ -89,11 +98,25 @@
    "url": "https://www.iiipicai.in/recruitment-of-managing-director/"
   },
   {
+   "id": "45d86434599d",
+   "source": "Income Tax",
+   "date": "2026-12-07",
+   "text": "CBDT has notified revised Rule 75 and Forms No. 41 and 41A for non-residents to furnish documents and information for claiming double taxation relief under section 159(1) and (2) of the Income-tax Act, 2025, including verification of residential status and investment-related disclosures, vide Notification No. 161/2026 dated 4 December 2026, with effect from the date of publication in the Official Gazette.",
+   "url": "https://www.incometax.gov.in/iec/foportal/latest-news"
+  },
+  {
    "id": "5584b826b78f",
    "source": "Income Tax",
    "date": "2026-12-07",
    "text": "CBDT has notified the Joint Secretary (Budget), Department of Economic Affairs, Ministry of Finance, as the designated authority for sharing information regarding the review of National Small Savings Fund (NSSF) account holders, including Public Provident Fund (PPF) and Sukanya Samriddhi Accounts, under section 258(1)(b) of the Income-tax Act, 2025, vide Notification No. 163/2026 dated 4 December 2026.",
    "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-No-163-2026.pdf"
+  },
+  {
+   "id": "6f6c9f09e0ea",
+   "source": "Income Tax",
+   "date": "2026-12-07",
+   "text": "CBDT has notified the Income-tax (Removal of Difficulties) Second Order, 2026, extending the applicability of Rule 75 of the Income-tax Rules, 2026, for verification of non-resident status while claiming double taxation relief under section 90 of the Income-tax Act, 1961, for A.Y. 2026-27 and earlier assessment years, vide Notification No. 162/2026 dated 4 December 2026, with effect from the date of publication in the Official Gazette.",
+   "url": "https://www.incometax.gov.in/iec/foportal/latest-news"
   },
   {
    "id": "73808125e118",
@@ -108,6 +131,13 @@
    "date": "2026-12-07",
    "text": "CBDT has notified the Income-tax (Removal of Difficulties) Second Order, 2026, extending the applicability of Rule 75 of the Income-tax Rules, 2026, for verification of non-resident status while claiming double taxation relief under section 90 of the Income-tax Act, 1961, for A.Y. 2026-27 and earlier assessment years, vide Notification No. 162/2026 dated 4 December 2026, with effect from the date of publication in the Official Gazette.",
    "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-162-2026.pdf"
+  },
+  {
+   "id": "d3b3edc7ec97",
+   "source": "Income Tax",
+   "date": "2026-12-07",
+   "text": "CBDT has notified the Joint Secretary (Budget), Department of Economic Affairs, Ministry of Finance, as the designated authority for sharing information regarding the review of National Small Savings Fund (NSSF) account holders, including Public Provident Fund (PPF) and Sukanya Samriddhi Accounts, under section 258(1)(b) of the Income-tax Act, 2025, vide Notification No. 163/2026 dated 4 December 2026.",
+   "url": "https://www.incometax.gov.in/iec/foportal/latest-news"
   },
   {
    "id": "3fc94d01ab52",
@@ -136,6 +166,13 @@
    "date": "2026-12-04",
    "text": "Panel of Insolvency Professionals Guidelines, 2026.",
    "url": "https://ibbi.gov.in/uploads/whatsnew/770332352332424054a8075740dd9f35.pdf"
+  },
+  {
+   "id": "5f7d3fff2469",
+   "source": "Income Tax",
+   "date": "2026-12-04",
+   "text": "CBDT has notified Form No. 173B for non-residents to furnish annual information for claiming exemption under Schedule IV [Table: Sl. No. 13B] of the Income-tax Act, 2025, vide Notification No. 156/2026 dated 30 November 2026, by inserting Rule 281B in the Income-tax Rules, 2026, with effect from the date of publication in the Official Gazette.",
+   "url": "https://www.incometax.gov.in/iec/foportal/latest-news"
   },
   {
    "id": "c68c5ccf61d2",
@@ -306,6 +343,13 @@
    "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/shri-santosh-kumar-shukla-takes-charge-as-executive-director-sebi_106020.html"
   },
   {
+   "id": "567128414b6b",
+   "source": "Income Tax",
+   "date": "2026-11-30",
+   "text": "CBDT has notified Form No. 180A for the New Development Bank (NDB) to furnish annual information for claiming exemption under Schedule VII [Table: Sl. No. 49] of the Income-tax Act, 2025, vide Notification No. 155/2026 dated 27 November 2026, by inserting Rule 288A in the Income-tax Rules, 2026, with effect from the date of publication in the Official Gazette.",
+   "url": "https://wwwnew.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-No-155-2026.pdf"
+  },
+  {
    "id": "839454bacd32",
    "source": "Income Tax",
    "date": "2026-11-30",
@@ -360,6 +404,13 @@
    "date": "2026-11-27",
    "text": "Circular: Guidelines on critical issues to be discussed during the meetings of Public Interest Directors of the Market Infrastructure Institutions",
    "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=fc2cfb582037f82d92801abc771712f1&fileName=Guidelines_on_critical_issues_to_be_discussed_during_the_meetings_of_Public_Interest_Directors_of_the_Market_Infrastructure_Institutions_20261127_1226.pdf&TitleName=Circular"
+  },
+  {
+   "id": "1ce62cf7c6d8",
+   "source": "Income Tax",
+   "date": "2026-11-27",
+   "text": "CBDT has notified a transfer pricing tolerance range of 1% for wholesale trading and 3% for all other cases for Assessment Year 2026-27, vide Notification No. 153/2026 dated 25 November 2026, under the Income-tax (Removal of Difficulties) Order, 2026, with retrospective applicability to the tax year ending 31 March 2026.",
+   "url": "https://wwwnew.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-153-2026.pdf"
   },
   {
    "id": "718f8c13bcb4",
@@ -584,13 +635,6 @@
    "date": "2026-11-17",
    "text": "Review of Margin Framework for Commodity Derivatives Segment",
    "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/review-of-margin-framework-for-commodity-derivatives-segment_105799.html"
-  },
-  {
-   "id": "284a751549d4",
-   "source": "SEBI",
-   "date": "2026-11-16",
-   "text": "SEBI Constitutes a Sub-Group of PMAC to Review Specified Provisions of the SEBI (ICDR) Regulations, 2018",
-   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/sebi-constitutes-a-sub-group-of-pmac-to-review-specified-provisions-of-the-sebi-icdr-regulations-2018_105790.html"
   },
   {
    "id": "4948044d8ac4",
