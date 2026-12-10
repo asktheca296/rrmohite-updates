@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-09T21:11:48.666Z",
+ "checked": "2026-12-10T09:44:11.201Z",
  "sources": {
   "Income Tax": {
    "ok": true,
    "found": 10,
-   "added": 6,
+   "added": 0,
    "failures": 0
   },
   "ICAI": {
@@ -13,15 +13,15 @@
    "added": 0,
    "failures": 0
   },
-  "SEBI": {
-   "ok": true,
-   "found": 6,
-   "added": 1,
-   "failures": 0
-  },
   "RBI": {
    "ok": true,
    "found": 10,
+   "added": 1,
+   "failures": 0
+  },
+  "NFRA": {
+   "ok": true,
+   "found": 6,
    "added": 0,
    "failures": 0
   },
@@ -31,7 +31,13 @@
    "added": 0,
    "failures": 0
   },
-  "NFRA": {
+  "IRDAI": {
+   "ok": true,
+   "found": 20,
+   "added": 0,
+   "failures": 0
+  },
+  "SEBI": {
    "ok": true,
    "found": 6,
    "added": 0,
@@ -42,11 +48,6 @@
    "found": 50,
    "added": 0,
    "failures": 0
-  },
-  "IRDAI": {
-   "ok": false,
-   "error": "https://irdai.gov.in/circulars: HTTP 504",
-   "failures": 2
   },
   "GST": {
    "ok": true,
@@ -62,6 +63,13 @@
   }
  },
  "items": [
+  {
+   "id": "38acf6ffd16b",
+   "source": "RBI",
+   "date": "2026-12-10",
+   "text": "Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0"
+  },
   {
    "id": "af3c2661b492",
    "source": "SEBI",
@@ -579,13 +587,6 @@
    "date": "2026-11-23",
    "text": "Reserve Bank of India (All India Financial Institutions - Securitisation Transactions) Amendment Directions, 2026",
    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13756&Mode=0"
-  },
-  {
-   "id": "6458c8bc8f70",
-   "source": "RBI",
-   "date": "2026-11-23",
-   "text": "Reserve Bank of India (Small Finance Banks - Securitisation Transactions) Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13754&Mode=0"
   },
   {
    "id": "3d52241e5a48",
