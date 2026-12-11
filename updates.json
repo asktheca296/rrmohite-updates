@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T09:44:11.201Z",
+ "checked": "2026-12-11T05:56:04.061Z",
  "sources": {
   "Income Tax": {
    "ok": true,
@@ -7,16 +7,16 @@
    "added": 0,
    "failures": 0
   },
+  "RBI": {
+   "ok": true,
+   "found": 10,
+   "added": 4,
+   "failures": 0
+  },
   "ICAI": {
    "ok": true,
    "found": 11,
    "added": 0,
-   "failures": 0
-  },
-  "RBI": {
-   "ok": true,
-   "found": 10,
-   "added": 1,
    "failures": 0
   },
   "NFRA": {
@@ -31,15 +31,15 @@
    "added": 0,
    "failures": 0
   },
+  "SEBI": {
+   "ok": true,
+   "found": 5,
+   "added": 1,
+   "failures": 0
+  },
   "IRDAI": {
    "ok": true,
    "found": 20,
-   "added": 0,
-   "failures": 0
-  },
-  "SEBI": {
-   "ok": true,
-   "found": 6,
    "added": 0,
    "failures": 0
   },
@@ -57,18 +57,60 @@
   },
   "Customs": {
    "ok": true,
-   "found": 3909,
-   "added": 0,
+   "found": 3910,
+   "added": 1,
    "failures": 0
   }
  },
  "items": [
+  {
+   "id": "d4dbed7b814e",
+   "source": "Customs",
+   "date": "2026-12-10",
+   "text": "Circular 56/2026: Mandatory declaration of IUPAC Name and CAS Number in Bills Of Entry/ Shipping Bills for import/export of dual-use chemicals covered under the Chemical Weapons Convention Act.",
+   "url": "https://taxinformation.cbic.gov.in/"
+  },
   {
    "id": "38acf6ffd16b",
    "source": "RBI",
    "date": "2026-12-10",
    "text": "Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district",
    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0"
+  },
+  {
+   "id": "94a64cde5282",
+   "source": "RBI",
+   "date": "2026-12-10",
+   "text": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0"
+  },
+  {
+   "id": "a8823f5a586f",
+   "source": "RBI",
+   "date": "2026-12-10",
+   "text": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0"
+  },
+  {
+   "id": "b1de867c605c",
+   "source": "RBI",
+   "date": "2026-12-10",
+   "text": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0"
+  },
+  {
+   "id": "bc1f31d5a71c",
+   "source": "RBI",
+   "date": "2026-12-10",
+   "text": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0"
+  },
+  {
+   "id": "3a07ee304864",
+   "source": "SEBI",
+   "date": "2026-12-10",
+   "text": "List of Properties of Pancard Clubs Limited group",
+   "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/list%20of%20properties%20of%20Pancard_p.pdf"
   },
   {
    "id": "af3c2661b492",
@@ -484,20 +526,6 @@
    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13762&Mode=0"
   },
   {
-   "id": "f6ac77da013b",
-   "source": "RBI",
-   "date": "2026-11-27",
-   "text": "Reserve Bank of India (Cash Withdrawal Transactions through Automated Teller Machines and Point of Sale Terminals) Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13761&Mode=0"
-  },
-  {
-   "id": "f9c3f42f5354",
-   "source": "RBI",
-   "date": "2026-11-27",
-   "text": "Section 42(1) of the Reserve Bank of India Act, 1934 - Change in Daily Minimum Cash Reserve Maintenance Requirement",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13759&Mode=0"
-  },
-  {
    "id": "00ac4b9e416e",
    "source": "SEBI",
    "date": "2026-11-27",
@@ -575,20 +603,6 @@
    "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/half-yearly-review-of-significant-indices-under-sebi-index-providers-regulations-2024_105853.html"
   },
   {
-   "id": "17d13f6e57f7",
-   "source": "RBI",
-   "date": "2026-11-23",
-   "text": "Reserve Bank of India (Non-Banking Financial Companies - Securitisation Transactions) Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13755&Mode=0"
-  },
-  {
-   "id": "4cea6763b755",
-   "source": "RBI",
-   "date": "2026-11-23",
-   "text": "Reserve Bank of India (All India Financial Institutions - Securitisation Transactions) Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13756&Mode=0"
-  },
-  {
    "id": "3d52241e5a48",
    "source": "SEBI",
    "date": "2026-11-23",
@@ -629,13 +643,6 @@
    "date": "2026-11-19",
    "text": "SEBI hosts IOSCO’s Asia-Pacific Regional Committee Regulatory Roundtable on Market Infrastructure Institutions",
    "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/sebi-hosts-iosco-s-asia-pacific-regional-committee-regulatory-roundtable-on-market-infrastructure-institutions_105848.html"
-  },
-  {
-   "id": "8d88e40b5387",
-   "source": "SEBI",
-   "date": "2026-11-17",
-   "text": "Review of Margin Framework for Commodity Derivatives Segment",
-   "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/review-of-margin-framework-for-commodity-derivatives-segment_105799.html"
   },
   {
    "id": "4948044d8ac4",
@@ -1251,13 +1258,6 @@
    "source": "Customs",
    "date": "2026-09-03",
    "text": "Circular 39/2026: Amendment to Circular No. 08/2026-Customs dated 28.02.2026 - Rationalization of documentation requirements under the Eligible Manufacturer Importer (EMI) Scheme",
-   "url": "https://taxinformation.cbic.gov.in/"
-  },
-  {
-   "id": "cba023760259",
-   "source": "Customs",
-   "date": "2026-09-01",
-   "text": "Circular 38/2026: Implementation of the Sea Cargo Manifest and Transshipment Regulations(SCMTR), 2018.",
    "url": "https://taxinformation.cbic.gov.in/"
   },
   {
