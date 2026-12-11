@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T05:56:04.061Z",
+ "checked": "2026-12-11T23:39:10.503Z",
  "sources": {
   "Income Tax": {
    "ok": true,
@@ -7,16 +7,22 @@
    "added": 0,
    "failures": 0
   },
-  "RBI": {
-   "ok": true,
-   "found": 10,
-   "added": 4,
-   "failures": 0
-  },
   "ICAI": {
    "ok": true,
    "found": 11,
    "added": 0,
+   "failures": 0
+  },
+  "SEBI": {
+   "ok": true,
+   "found": 4,
+   "added": 0,
+   "failures": 0
+  },
+  "RBI": {
+   "ok": true,
+   "found": 7,
+   "added": 7,
    "failures": 0
   },
   "NFRA": {
@@ -26,12 +32,6 @@
    "failures": 0
   },
   "IBBI": {
-   "ok": true,
-   "found": 4,
-   "added": 0,
-   "failures": 0
-  },
-  "SEBI": {
    "ok": true,
    "found": 5,
    "added": 1,
@@ -46,7 +46,7 @@
   "IFSCA": {
    "ok": true,
    "found": 50,
-   "added": 0,
+   "added": 1,
    "failures": 0
   },
   "GST": {
@@ -57,17 +57,45 @@
   },
   "Customs": {
    "ok": true,
-   "found": 3910,
-   "added": 1,
+   "found": 3912,
+   "added": 2,
    "failures": 0
   }
  },
  "items": [
   {
+   "id": "ae0cd7f913e2",
+   "source": "IBBI",
+   "date": "2026-12-11",
+   "text": "Mr. Dayainder Singh Sidhu takes charge as Executive Director, IBBI.",
+   "url": "https://ibbi.gov.in/uploads/whatsnew/7c984f98efe8c9d3e4ff79a48b9a65a9.pdf"
+  },
+  {
+   "id": "7049bda9fef6",
+   "source": "IFSCA",
+   "date": "2026-12-11",
+   "text": "Circular: Clarification regarding approval requirement on Overseas Direct Investment made in Capital Market Intermediaries",
+   "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=fc2cfb582037f82d92801abc7778f04d&fileName=Circular_Clarification_regarding_approval_requirement_on_Overseas_Direct_Investment_made_in_Capital_Market_Intermediaries__20261211_0629.pdf&TitleName=Circular"
+  },
+  {
+   "id": "bd54deff926c",
+   "source": "Customs",
+   "date": "2026-12-10",
+   "text": "Notification 39/2026-Customs: Seeks to extend timeline for import of raw sugar under TRQ",
+   "url": "https://taxinformation.cbic.gov.in/"
+  },
+  {
    "id": "d4dbed7b814e",
    "source": "Customs",
    "date": "2026-12-10",
    "text": "Circular 56/2026: Mandatory declaration of IUPAC Name and CAS Number in Bills Of Entry/ Shipping Bills for import/export of dual-use chemicals covered under the Chemical Weapons Convention Act.",
+   "url": "https://taxinformation.cbic.gov.in/"
+  },
+  {
+   "id": "e870795b8262",
+   "source": "Customs",
+   "date": "2026-12-10",
+   "text": "Circular 55/2026: Clarification regarding the relevant date for determining the eligibility and applicable rates under RoDTEP/RoSCTL schemes -reg.",
    "url": "https://taxinformation.cbic.gov.in/"
   },
   {
@@ -1247,20 +1275,6 @@
    "url": "https://taxinformation.cbic.gov.in/"
   },
   {
-   "id": "26ad00f4515f",
-   "source": "Customs",
-   "date": "2026-09-03",
-   "text": "Circular 41/2026: National Assessment Centre (NAC) Portal for Trade and department for effective dissemination of information",
-   "url": "https://taxinformation.cbic.gov.in/"
-  },
-  {
-   "id": "d73f0c7d361b",
-   "source": "Customs",
-   "date": "2026-09-03",
-   "text": "Circular 39/2026: Amendment to Circular No. 08/2026-Customs dated 28.02.2026 - Rationalization of documentation requirements under the Eligible Manufacturer Importer (EMI) Scheme",
-   "url": "https://taxinformation.cbic.gov.in/"
-  },
-  {
    "id": "0ae9b686b598",
    "source": "Income Tax",
    "date": "2026-09-01",
@@ -1287,13 +1301,6 @@
    "date": "2026-08-26",
    "text": "Circular: Requirement for Fund Management Entities (FMEs) to maintain a website or webpage",
    "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d0459994ee804&fileName=Circular_Requirement_for_Fund_Management_Entities__FMEs__to_maintain_a_website_or_webpage_26_Aug_2026_20260827_0806.pdf&TitleName=Circular"
-  },
-  {
-   "id": "4d6d355c94e9",
-   "source": "IFSCA",
-   "date": "2026-08-25",
-   "text": "Circular: Extension of timeline for obtaining International Securities Identification Numbers (ISINs) from a recognised depository in IFSC",
-   "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999453321&fileName=Circular___Extension_of_timeline_for_ISIN_transfer___final_20260825_0503.pdf&TitleName=Circular"
   },
   {
    "id": "d94dbd66f92c",
