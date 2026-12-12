@@ -1,6 +1,12 @@
 {
- "checked": "2026-12-11T23:39:10.503Z",
+ "checked": "2026-12-12T14:53:04.991Z",
  "sources": {
+  "RBI": {
+   "ok": true,
+   "found": 7,
+   "added": 7,
+   "failures": 0
+  },
   "Income Tax": {
    "ok": true,
    "found": 10,
@@ -13,28 +19,16 @@
    "added": 0,
    "failures": 0
   },
+  "IBBI": {
+   "ok": true,
+   "found": 5,
+   "added": 0,
+   "failures": 0
+  },
   "SEBI": {
    "ok": true,
    "found": 4,
    "added": 0,
-   "failures": 0
-  },
-  "RBI": {
-   "ok": true,
-   "found": 7,
-   "added": 7,
-   "failures": 0
-  },
-  "NFRA": {
-   "ok": true,
-   "found": 6,
-   "added": 0,
-   "failures": 0
-  },
-  "IBBI": {
-   "ok": true,
-   "found": 5,
-   "added": 1,
    "failures": 0
   },
   "IRDAI": {
@@ -43,10 +37,16 @@
    "added": 0,
    "failures": 0
   },
+  "NFRA": {
+   "ok": true,
+   "found": 6,
+   "added": 0,
+   "failures": 0
+  },
   "IFSCA": {
    "ok": true,
    "found": 50,
-   "added": 1,
+   "added": 0,
    "failures": 0
   },
   "GST": {
@@ -58,7 +58,7 @@
   "Customs": {
    "ok": true,
    "found": 3912,
-   "added": 2,
+   "added": 1,
    "failures": 0
   }
  },
