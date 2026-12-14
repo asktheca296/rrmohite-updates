@@ -1,13 +1,7 @@
 {
- "checked": "2026-12-13T21:47:23.615Z",
+ "checked": "2026-12-14T14:19:13.391Z",
  "sources": {
   "Income Tax": {
-   "ok": true,
-   "found": 10,
-   "added": 0,
-   "failures": 0
-  },
-  "RBI": {
    "ok": true,
    "found": 10,
    "added": 0,
@@ -19,21 +13,21 @@
    "added": 0,
    "failures": 0
   },
-  "SEBI": {
+  "RBI": {
    "ok": true,
-   "found": 4,
-   "added": 0,
-   "failures": 0
-  },
-  "IBBI": {
-   "ok": true,
-   "found": 5,
+   "found": 10,
    "added": 0,
    "failures": 0
   },
   "NFRA": {
    "ok": true,
    "found": 6,
+   "added": 0,
+   "failures": 0
+  },
+  "IBBI": {
+   "ok": true,
+   "found": 5,
    "added": 0,
    "failures": 0
   },
@@ -48,6 +42,11 @@
    "found": 50,
    "added": 0,
    "failures": 0
+  },
+  "SEBI": {
+   "ok": false,
+   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted addresses: 202.191.181.158:443, timeout: 10000ms))",
+   "failures": 1
   },
   "GST": {
    "ok": true,
