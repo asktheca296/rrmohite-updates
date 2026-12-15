@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-14T14:19:13.391Z",
+ "checked": "2026-12-15T12:02:37.516Z",
  "sources": {
   "Income Tax": {
    "ok": true,
    "found": 10,
-   "added": 0,
+   "added": 2,
    "failures": 0
   },
   "ICAI": {
@@ -16,6 +16,12 @@
   "RBI": {
    "ok": true,
    "found": 10,
+   "added": 1,
+   "failures": 0
+  },
+  "SEBI": {
+   "ok": true,
+   "found": 2,
    "added": 0,
    "failures": 0
   },
@@ -43,11 +49,6 @@
    "added": 0,
    "failures": 0
   },
-  "SEBI": {
-   "ok": false,
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted addresses: 202.191.181.158:443, timeout: 10000ms))",
-   "failures": 1
-  },
   "GST": {
    "ok": true,
    "found": 1304,
@@ -62,6 +63,27 @@
   }
  },
  "items": [
+  {
+   "id": "0eebc2fa1305",
+   "source": "Income Tax",
+   "date": "2026-12-15",
+   "text": "CBDT has issued a corrigendum to Notification No. 161/2026, dated 27th November, 2026, substituting Sl. No. 9 in Part B of Form No. 180A with “Total interest paid/credited during the year in India:”, vide Notification No. 166/2026 dated 9th December, 2026.",
+   "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-166-2026.pdf##"
+  },
+  {
+   "id": "616be2943e80",
+   "source": "Income Tax",
+   "date": "2026-12-15",
+   "text": "CBDT has rescinded Notification No. S.O. 96(E) dated 7 January 2009, vide Notification No. 165/2026 dated December 2026, while preserving actions taken or omitted before such rescission, with effect from the date of publication in the Official Gazette.",
+   "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-165-2026.pdf##"
+  },
+  {
+   "id": "1502f492e6f0",
+   "source": "RBI",
+   "date": "2026-12-15",
+   "text": "Swap Facility for FCNR (B) Deposits",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0"
+  },
   {
    "id": "ae0cd7f913e2",
    "source": "IBBI",
@@ -544,13 +566,6 @@
    "date": "2026-11-27",
    "text": "Reserve Bank of India (Local Area Banks - Know Your Customer) Second Amendment Directions, 2026",
    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13765&Mode=0"
-  },
-  {
-   "id": "e9f1a5e94a0b",
-   "source": "RBI",
-   "date": "2026-11-27",
-   "text": "Reserve Bank of India (White Label ATM Operators) Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13762&Mode=0"
   },
   {
    "id": "00ac4b9e416e",
