@@ -1,10 +1,16 @@
 {
- "checked": "2026-12-15T12:02:37.516Z",
+ "checked": "2026-12-16T05:59:07.195Z",
  "sources": {
   "Income Tax": {
    "ok": true,
    "found": 10,
-   "added": 2,
+   "added": 0,
+   "failures": 0
+  },
+  "RBI": {
+   "ok": true,
+   "found": 10,
+   "added": 7,
    "failures": 0
   },
   "ICAI": {
@@ -13,15 +19,9 @@
    "added": 0,
    "failures": 0
   },
-  "RBI": {
+  "IBBI": {
    "ok": true,
-   "found": 10,
-   "added": 1,
-   "failures": 0
-  },
-  "SEBI": {
-   "ok": true,
-   "found": 2,
+   "found": 5,
    "added": 0,
    "failures": 0
   },
@@ -31,10 +31,10 @@
    "added": 0,
    "failures": 0
   },
-  "IBBI": {
+  "SEBI": {
    "ok": true,
-   "found": 5,
-   "added": 0,
+   "found": 3,
+   "added": 2,
    "failures": 0
   },
   "IRDAI": {
@@ -57,12 +57,19 @@
   },
   "Customs": {
    "ok": true,
-   "found": 3912,
+   "found": 3913,
    "added": 1,
    "failures": 0
   }
  },
  "items": [
+  {
+   "id": "7cb5bbf952d0",
+   "source": "Customs",
+   "date": "2026-12-15",
+   "text": "Circular 57/2026: Clarifications relating to warehoused goods – operations under section 65 of the Customs Act, 1962 and the Manufacture and Other Operations in Warehouse Regulations, 2019, and validity of Origin Declaration under the India–UK Comprehensive Economic and Trade Agreement.",
+   "url": "https://taxinformation.cbic.gov.in/"
+  },
   {
    "id": "0eebc2fa1305",
    "source": "Income Tax",
@@ -83,6 +90,69 @@
    "date": "2026-12-15",
    "text": "Swap Facility for FCNR (B) Deposits",
    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0"
+  },
+  {
+   "id": "1632997076bb",
+   "source": "RBI",
+   "date": "2026-12-15",
+   "text": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0"
+  },
+  {
+   "id": "5695cfa809a5",
+   "source": "RBI",
+   "date": "2026-12-15",
+   "text": "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0"
+  },
+  {
+   "id": "6e6bb5144dc4",
+   "source": "RBI",
+   "date": "2026-12-15",
+   "text": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0"
+  },
+  {
+   "id": "80cf1cba2398",
+   "source": "RBI",
+   "date": "2026-12-15",
+   "text": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0"
+  },
+  {
+   "id": "8a76497c8826",
+   "source": "RBI",
+   "date": "2026-12-15",
+   "text": "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0"
+  },
+  {
+   "id": "9e8468c4d9f6",
+   "source": "RBI",
+   "date": "2026-12-15",
+   "text": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0"
+  },
+  {
+   "id": "e725a5804064",
+   "source": "RBI",
+   "date": "2026-12-15",
+   "text": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0"
+  },
+  {
+   "id": "7f0419a5199d",
+   "source": "SEBI",
+   "date": "2026-12-15",
+   "text": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html"
+  },
+  {
+   "id": "892375fd5850",
+   "source": "SEBI",
+   "date": "2026-12-15",
+   "text": "Review of Periodic Reporting format for Credit Rating Agencies",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html"
   },
   {
    "id": "ae0cd7f913e2",
@@ -519,55 +589,6 @@
    "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-no-153-2026.pdf"
   },
   {
-   "id": "39845e307ea2",
-   "source": "RBI",
-   "date": "2026-11-27",
-   "text": "Reserve Bank of India (Payment Banks - Know Your Customer) Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13768&Mode=0"
-  },
-  {
-   "id": "46a79c5c3018",
-   "source": "RBI",
-   "date": "2026-11-27",
-   "text": "Reserve Bank of India (Small Finance Banks - Know Your Customer) Second Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13764&Mode=0"
-  },
-  {
-   "id": "9528b0440365",
-   "source": "RBI",
-   "date": "2026-11-27",
-   "text": "Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13767&Mode=0"
-  },
-  {
-   "id": "c01fa0f56a15",
-   "source": "RBI",
-   "date": "2026-11-27",
-   "text": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0"
-  },
-  {
-   "id": "c82960842247",
-   "source": "RBI",
-   "date": "2026-11-27",
-   "text": "Reserve Bank of India (Digital Payments – Card-based transaction) Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13760&Mode=0"
-  },
-  {
-   "id": "d719d061ad0a",
-   "source": "RBI",
-   "date": "2026-11-27",
-   "text": "Reserve Bank of India (Regional Rural Banks - Know Your Customer) Second Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13766&Mode=0"
-  },
-  {
-   "id": "e617f15db6f4",
-   "source": "RBI",
-   "date": "2026-11-27",
-   "text": "Reserve Bank of India (Local Area Banks - Know Your Customer) Second Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13765&Mode=0"
-  },
-  {
    "id": "00ac4b9e416e",
    "source": "SEBI",
    "date": "2026-11-27",
@@ -652,13 +673,6 @@
    "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/advisory-regarding-unregulated-pre-listing-premium-often-called-as-grey-market-premium-gmp-for-upcoming-initial-public-offers-ipos-_105942.html"
   },
   {
-   "id": "dff388cc0f94",
-   "source": "SEBI",
-   "date": "2026-11-23",
-   "text": "Caution to investors regarding impersonation of SEBI registered intermediaries on closed user groups of social media platforms",
-   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/caution-to-investors-regarding-impersonation-of-sebi-registered-intermediaries-on-closed-user-groups-of-social-media-platforms_105944.html"
-  },
-  {
    "id": "8f532f11b32e",
    "source": "Customs",
    "date": "2026-11-20",
@@ -678,13 +692,6 @@
    "date": "2026-11-19",
    "text": "Corrigendum for CGST Amendment rules 2026 issued vide notification 05/2026-Central Tax",
    "url": "https://taxinformation.cbic.gov.in/"
-  },
-  {
-   "id": "b7a6209ee781",
-   "source": "SEBI",
-   "date": "2026-11-19",
-   "text": "SEBI hosts IOSCO’s Asia-Pacific Regional Committee Regulatory Roundtable on Market Infrastructure Institutions",
-   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/sebi-hosts-iosco-s-asia-pacific-regional-committee-regulatory-roundtable-on-market-infrastructure-institutions_105848.html"
   },
   {
    "id": "4948044d8ac4",
@@ -1280,13 +1287,6 @@
    "date": "2026-09-08",
    "text": "Circular: Amendment to the Circular titled “Master Circular for Credit Rating Agencies in the IFSC”",
    "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d0459998ab198&fileName=Amendment_to_the_Circular_titled_%E2%80%9CMaster_Circular_for_Credit_Rating_Agencies_in_the_IFSC__1__20260908_0616.pdf&TitleName=Circular"
-  },
-  {
-   "id": "1c0ff8efd8c3",
-   "source": "Customs",
-   "date": "2026-09-03",
-   "text": "Circular 40/2026: Checklists for mandatory compliance for Cosmetics/Drugs/Medical Devices to be verified by the Customs officer before granting out-of-charge in case of PGA facilitated Bills of Entry",
-   "url": "https://taxinformation.cbic.gov.in/"
   },
   {
    "id": "0ae9b686b598",
