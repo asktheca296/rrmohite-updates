@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-16T17:19:59.546Z",
+ "checked": "2026-12-17T00:12:16.204Z",
  "sources": {
   "Income Tax": {
    "ok": true,
    "found": 10,
-   "added": 1,
+   "added": 0,
    "failures": 0
   },
   "ICAI": {
@@ -22,7 +22,7 @@
   "SEBI": {
    "ok": true,
    "found": 4,
-   "added": 1,
+   "added": 0,
    "failures": 0
   },
   "NFRA": {
