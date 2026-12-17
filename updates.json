@@ -1,7 +1,13 @@
 {
- "checked": "2026-12-17T05:59:16.182Z",
+ "checked": "2026-12-17T13:16:17.944Z",
  "sources": {
   "Income Tax": {
+   "ok": true,
+   "found": 10,
+   "added": 0,
+   "failures": 0
+  },
+  "RBI": {
    "ok": true,
    "found": 10,
    "added": 0,
@@ -13,27 +19,21 @@
    "added": 0,
    "failures": 0
   },
-  "RBI": {
-   "ok": true,
-   "found": 10,
-   "added": 0,
-   "failures": 0
-  },
   "SEBI": {
    "ok": true,
-   "found": 4,
+   "found": 5,
+   "added": 2,
+   "failures": 0
+  },
+  "IBBI": {
+   "ok": true,
+   "found": 5,
    "added": 0,
    "failures": 0
   },
   "NFRA": {
    "ok": true,
    "found": 6,
-   "added": 0,
-   "failures": 0
-  },
-  "IBBI": {
-   "ok": true,
-   "found": 5,
    "added": 0,
    "failures": 0
   },
@@ -63,6 +63,20 @@
   }
  },
  "items": [
+  {
+   "id": "a578a87cc763",
+   "source": "SEBI",
+   "date": "2026-12-17",
+   "text": "General Remittance Order dated December 17, 2026 against Aditya N Agarwal (PAN: AKTPA4024B) in the matter of Kalahridhaan Trendz Limited under RC No. 9310 of 2026",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-17-2026-against-aditya-n-agarwal-pan-aktpa4024b-in-the-matter-of-kalahridhaan-trendz-limited-under-rc-no-9310-of-2026_106318.html"
+  },
+  {
+   "id": "df5c77bd020b",
+   "source": "SEBI",
+   "date": "2026-12-17",
+   "text": "General Remittance Order dated December 17, 2026 against Sunitadevi Niranjan Agarwal (PAN: ADRPS3295H) in the matter of Kalahridhaan Trendz Limited under RC No. 9311 of 2026",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-17-2026-against-sunitadevi-niranjan-agarwal-pan-adrps3295h-in-the-matter-of-kalahridhaan-trendz-limited-under-rc-no-9311-of-2026_106320.html"
+  },
   {
    "id": "f8ec0ba69d9e",
    "source": "Income Tax",
@@ -664,20 +678,6 @@
    "date": "2026-11-25",
    "text": "Circular: Amendment to the \"Master Circular for recognised Stock Exchanges and recognised Clearing Corporations\"",
    "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=fc2cfb582037f82d92801abc770d995c&fileName=Circular_on_Amendment_to_the_Master_Circular_for_recognised_Stock_Exchanges_and_recognised_Clearing_Corporations_20261125_0114.pdf&TitleName=Circular"
-  },
-  {
-   "id": "133455490025",
-   "source": "SEBI",
-   "date": "2026-11-25",
-   "text": "Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies",
-   "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/simplification-of-client-on-boarding-and-rationalisation-of-risk-management-framework-at-kyc-registration-agencies_105839.html"
-  },
-  {
-   "id": "f17e4e3c4cc5",
-   "source": "SEBI",
-   "date": "2026-11-25",
-   "text": "Half-yearly review of -Significant Indices- under SEBI (Index Providers) Regulations, 2024",
-   "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/half-yearly-review-of-significant-indices-under-sebi-index-providers-regulations-2024_105853.html"
   },
   {
    "id": "8f532f11b32e",
