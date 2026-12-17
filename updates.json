@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T13:16:17.944Z",
+ "checked": "2026-12-17T19:46:32.034Z",
  "sources": {
   "Income Tax": {
    "ok": true,
@@ -19,12 +19,6 @@
    "added": 0,
    "failures": 0
   },
-  "SEBI": {
-   "ok": true,
-   "found": 5,
-   "added": 2,
-   "failures": 0
-  },
   "IBBI": {
    "ok": true,
    "found": 5,
@@ -34,6 +28,12 @@
   "NFRA": {
    "ok": true,
    "found": 6,
+   "added": 0,
+   "failures": 0
+  },
+  "SEBI": {
+   "ok": true,
+   "found": 5,
    "added": 0,
    "failures": 0
   },
