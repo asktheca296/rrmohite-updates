@@ -1,13 +1,7 @@
 {
- "checked": "2026-12-18T09:43:58.079Z",
+ "checked": "2026-12-18T17:44:29.401Z",
  "sources": {
   "Income Tax": {
-   "ok": true,
-   "found": 10,
-   "added": 0,
-   "failures": 0
-  },
-  "RBI": {
    "ok": true,
    "found": 10,
    "added": 0,
@@ -19,9 +13,15 @@
    "added": 0,
    "failures": 0
   },
-  "SEBI": {
+  "RBI": {
    "ok": true,
-   "found": 5,
+   "found": 10,
+   "added": 0,
+   "failures": 0
+  },
+  "NFRA": {
+   "ok": true,
+   "found": 6,
    "added": 0,
    "failures": 0
   },
@@ -31,10 +31,10 @@
    "added": 0,
    "failures": 0
   },
-  "NFRA": {
+  "SEBI": {
    "ok": true,
    "found": 6,
-   "added": 0,
+   "added": 3,
    "failures": 0
   },
   "IRDAI": {
@@ -58,11 +58,18 @@
   "Customs": {
    "ok": true,
    "found": 3914,
-   "added": 1,
+   "added": 0,
    "failures": 0
   }
  },
  "items": [
+  {
+   "id": "85bd90c1820f",
+   "source": "SEBI",
+   "date": "2026-12-18",
+   "text": "Common Advertisement Code for Specified SEBI Regulated Entities",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/common-advertisement-code-for-specified-sebi-regulated-entities_106360.html"
+  },
   {
    "id": "fd16894f1814",
    "source": "Customs",
@@ -71,11 +78,25 @@
    "url": "https://taxinformation.cbic.gov.in/"
   },
   {
+   "id": "3e7049ab58ac",
+   "source": "SEBI",
+   "date": "2026-12-17",
+   "text": "Order in respect of Vijay Chemical Industries India P Ltd issued under RC-3747 of 2021 drawn against Chromatic India Ltd",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/order-in-respect-of-vijay-chemical-industries-india-p-ltd-issued-under-rc-3747-of-2021-drawn-against-chromatic-india-ltd_106357.html"
+  },
+  {
    "id": "a578a87cc763",
    "source": "SEBI",
    "date": "2026-12-17",
    "text": "General Remittance Order dated December 17, 2026 against Aditya N Agarwal (PAN: AKTPA4024B) in the matter of Kalahridhaan Trendz Limited under RC No. 9310 of 2026",
    "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-17-2026-against-aditya-n-agarwal-pan-aktpa4024b-in-the-matter-of-kalahridhaan-trendz-limited-under-rc-no-9310-of-2026_106318.html"
+  },
+  {
+   "id": "ae1c83425edb",
+   "source": "SEBI",
+   "date": "2026-12-17",
+   "text": "Order in respect of Gharda Chemicals Ltd issued under RC-3747 of 2021 drawn against Chromatic India Ltd",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/order-in-respect-of-gharda-chemicals-ltd-issued-under-rc-3747-of-2021-drawn-against-chromatic-india-ltd_106356.html"
   },
   {
    "id": "df5c77bd020b",
@@ -622,27 +643,6 @@
    "date": "2026-11-27",
    "text": "CBDT has notified a transfer pricing tolerance range of 1% for wholesale trading and 3% for all other cases for Assessment Year 2026-27, vide Notification No. 153/2026 dated 25 November 2026, under the Income-tax (Removal of Difficulties) Order, 2026, with retrospective applicability to the tax year ending 31 March 2026.",
    "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-no-153-2026.pdf"
-  },
-  {
-   "id": "00ac4b9e416e",
-   "source": "SEBI",
-   "date": "2026-11-27",
-   "text": "Clarification on certain media reports regarding Consultation Paper on Strengthening the Governance of Market Infrastructure Institutions (MIIs)",
-   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/clarification-on-certain-media-reports-regarding-consultation-paper-on-strengthening-the-governance-of-market-infrastructure-institutions-miis-_105978.html"
-  },
-  {
-   "id": "23d8ee204ded",
-   "source": "SEBI",
-   "date": "2026-11-27",
-   "text": "Order in respect of Raj Kumar Yadav in the matter of M/s Real Sunshine Corp Limited",
-   "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-respect-of-raj-kumar-yadav-in-the-matter-of-m-s-real-sunshine-corp-limited_105972.html"
-  },
-  {
-   "id": "fb0973996fec",
-   "source": "SEBI",
-   "date": "2026-11-27",
-   "text": "FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)",
-   "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html"
   },
   {
    "id": "c0167f4adcad",
