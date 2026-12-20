@@ -1,6 +1,12 @@
 {
- "checked": "2026-12-20T05:10:37.580Z",
+ "checked": "2026-12-20T12:28:03.131Z",
  "sources": {
+  "RBI": {
+   "ok": true,
+   "found": 10,
+   "added": 0,
+   "failures": 0
+  },
   "Income Tax": {
    "ok": true,
    "found": 10,
@@ -13,15 +19,9 @@
    "added": 0,
    "failures": 0
   },
-  "RBI": {
+  "IBBI": {
    "ok": true,
-   "found": 10,
-   "added": 0,
-   "failures": 0
-  },
-  "SEBI": {
-   "ok": true,
-   "found": 6,
+   "found": 5,
    "added": 0,
    "failures": 0
   },
@@ -31,9 +31,9 @@
    "added": 0,
    "failures": 0
   },
-  "IBBI": {
+  "SEBI": {
    "ok": true,
-   "found": 5,
+   "found": 6,
    "added": 0,
    "failures": 0
   },
