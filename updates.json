@@ -1,7 +1,13 @@
 {
- "checked": "2026-12-20T19:22:23.083Z",
+ "checked": "2026-12-21T00:26:01.187Z",
  "sources": {
   "Income Tax": {
+   "ok": true,
+   "found": 10,
+   "added": 0,
+   "failures": 0
+  },
+  "RBI": {
    "ok": true,
    "found": 10,
    "added": 0,
@@ -19,21 +25,15 @@
    "added": 0,
    "failures": 0
   },
-  "RBI": {
+  "IBBI": {
    "ok": true,
-   "found": 10,
+   "found": 5,
    "added": 0,
    "failures": 0
   },
   "NFRA": {
    "ok": true,
    "found": 6,
-   "added": 0,
-   "failures": 0
-  },
-  "IBBI": {
-   "ok": true,
-   "found": 5,
    "added": 0,
    "failures": 0
   },
