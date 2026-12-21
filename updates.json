@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T10:44:36.434Z",
+ "checked": "2026-12-21T21:07:40.589Z",
  "sources": {
   "Income Tax": {
    "ok": true,
@@ -9,31 +9,36 @@
   },
   "ICAI": {
    "ok": true,
-   "found": 11,
+   "found": 10,
    "added": 0,
+   "failures": 0
+  },
+  "SEBI": {
+   "ok": true,
+   "found": 7,
+   "added": 2,
    "failures": 0
   },
   "RBI": {
    "ok": true,
    "found": 10,
+   "added": 1,
+   "failures": 0
+  },
+  "IRDAI": {
+   "ok": false,
+   "error": "IRDAI: no circulars found (page layout may have changed)",
+   "failures": 2
+  },
+  "NFRA": {
+   "ok": true,
+   "found": 6,
    "added": 0,
    "failures": 0
   },
   "IBBI": {
    "ok": true,
    "found": 5,
-   "added": 0,
-   "failures": 0
-  },
-  "SEBI": {
-   "ok": true,
-   "found": 6,
-   "added": 0,
-   "failures": 0
-  },
-  "NFRA": {
-   "ok": true,
-   "found": 6,
    "added": 0,
    "failures": 0
   },
@@ -54,14 +59,30 @@
    "found": 3914,
    "added": 0,
    "failures": 0
-  },
-  "IRDAI": {
-   "ok": false,
-   "error": "The operation was aborted due to timeout",
-   "failures": 1
   }
  },
  "items": [
+  {
+   "id": "69a1a04953ca",
+   "source": "RBI",
+   "date": "2026-12-21",
+   "text": "Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13794&Mode=0"
+  },
+  {
+   "id": "331ec3fc18a1",
+   "source": "SEBI",
+   "date": "2026-12-21",
+   "text": "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
+   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html"
+  },
+  {
+   "id": "0b16a2e37cc3",
+   "source": "SEBI",
+   "date": "2026-12-18",
+   "text": "Judgment dated 18.12.2026 passed by the Hon’ble SEBI Special Court, Mumbai in SEBI Special Case No. 35 of 2015 – SEBI v Prakash Fotran Softech Ltd and Anr.",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/judgment-dated-18-12-2026-passed-by-the-hon-ble-sebi-special-court-mumbai-in-sebi-special-case-no-35-of-2015-sebi-v-prakash-fotran-softech-ltd-and-anr-_106403.html"
+  },
   {
    "id": "85bd90c1820f",
    "source": "SEBI",
@@ -560,13 +581,6 @@
    "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html"
   },
   {
-   "id": "e19bce3f0b73",
-   "source": "SEBI",
-   "date": "2026-12-01",
-   "text": "Shri Santosh Kumar Shukla takes charge as Executive Director, SEBI",
-   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/shri-santosh-kumar-shukla-takes-charge-as-executive-director-sebi_106020.html"
-  },
-  {
    "id": "567128414b6b",
    "source": "Income Tax",
    "date": "2026-11-30",
@@ -600,20 +614,6 @@
    "date": "2026-11-30",
    "text": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0"
-  },
-  {
-   "id": "fe8652364d41",
-   "source": "RBI",
-   "date": "2026-11-30",
-   "text": "Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025)",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13770&Mode=0"
-  },
-  {
-   "id": "f6e83674da47",
-   "source": "SEBI",
-   "date": "2026-11-30",
-   "text": "Order in respect of Mr. Anil Gurjar in the matter of Unregistered Investment Adviser - Insight Research",
-   "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-respect-of-mr-anil-gurjar-in-the-matter-of-unregistered-investment-adviser-insight-research_105999.html"
   },
   {
    "id": "109b787e9bee",
