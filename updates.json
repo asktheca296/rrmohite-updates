@@ -1,12 +1,6 @@
 {
- "checked": "2026-12-22T10:22:51.004Z",
+ "checked": "2026-12-22T19:24:15.415Z",
  "sources": {
-  "RBI": {
-   "ok": true,
-   "found": 10,
-   "added": 10,
-   "failures": 0
-  },
   "Income Tax": {
    "ok": true,
    "found": 10,
@@ -19,21 +13,27 @@
    "added": 0,
    "failures": 0
   },
-  "SEBI": {
+  "RBI": {
    "ok": true,
-   "found": 8,
-   "added": 1,
-   "failures": 0
-  },
-  "IBBI": {
-   "ok": true,
-   "found": 5,
+   "found": 10,
    "added": 0,
    "failures": 0
   },
   "NFRA": {
    "ok": true,
    "found": 6,
+   "added": 0,
+   "failures": 0
+  },
+  "SEBI": {
+   "ok": true,
+   "found": 7,
+   "added": 1,
+   "failures": 0
+  },
+  "IBBI": {
+   "ok": true,
+   "found": 5,
    "added": 0,
    "failures": 0
   },
@@ -46,7 +46,7 @@
   "IFSCA": {
    "ok": true,
    "found": 50,
-   "added": 0,
+   "added": 1,
    "failures": 0
   },
   "GST": {
@@ -63,6 +63,13 @@
   }
  },
  "items": [
+  {
+   "id": "be62ac081312",
+   "source": "IFSCA",
+   "date": "2026-12-22",
+   "text": "Circular: Master Circular for recognised Stock Exchanges and recognised Clearing Corporations , updated as on December 22, 2026",
+   "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=fc2cfb582037f82d92801abc77b9914d&fileName=Master_Circular_for_recognised_Stock_Exchanges_and_recognised_Clearing_Corporations_20261222_0711.pdf&TitleName=Circular"
+  },
   {
    "id": "14d8908bd700",
    "source": "RBI",
@@ -132,6 +139,13 @@
    "date": "2026-12-22",
    "text": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0"
+  },
+  {
+   "id": "681bb3cd4605",
+   "source": "SEBI",
+   "date": "2026-12-22",
+   "text": "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
+   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html"
   },
   {
    "id": "69a1a04953ca",
@@ -580,13 +594,6 @@
    "date": "2026-12-02",
    "text": "Recruitment of Managing Director-IIIPI",
    "url": "https://ibbi.gov.in/uploads/whatsnew/91f3537ce5dd8d99dfb6902bf11653f1.pdf"
-  },
-  {
-   "id": "92cff1d10c45",
-   "source": "SEBI",
-   "date": "2026-12-02",
-   "text": "Advisory regarding Investment in Unregulated Products, including Foreign Securities",
-   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/advisory-regarding-investment-in-unregulated-products-including-foreign-securities_106036.html"
   },
   {
    "id": "7a41f0d75bbe",
@@ -1315,13 +1322,6 @@
    "date": "2026-08-27",
    "text": "Investment in Maharajah INR Bonds issued by New Development Bank (NDB)",
    "url": "https://irdai.gov.in/document-detail?documentId=9768288"
-  },
-  {
-   "id": "d9fae1e05b61",
-   "source": "IFSCA",
-   "date": "2026-08-26",
-   "text": "Circular: Requirement for Fund Management Entities (FMEs) to maintain a website or webpage",
-   "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d0459994ee804&fileName=Circular_Requirement_for_Fund_Management_Entities__FMEs__to_maintain_a_website_or_webpage_26_Aug_2026_20260827_0806.pdf&TitleName=Circular"
   },
   {
    "id": "d94dbd66f92c",
