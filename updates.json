@@ -1,13 +1,13 @@
 {
- "checked": "2026-12-22T02:42:28.767Z",
+ "checked": "2026-12-22T10:22:51.004Z",
  "sources": {
-  "Income Tax": {
+  "RBI": {
    "ok": true,
    "found": 10,
-   "added": 0,
+   "added": 10,
    "failures": 0
   },
-  "RBI": {
+  "Income Tax": {
    "ok": true,
    "found": 10,
    "added": 0,
@@ -21,8 +21,8 @@
   },
   "SEBI": {
    "ok": true,
-   "found": 7,
-   "added": 0,
+   "found": 8,
+   "added": 1,
    "failures": 0
   },
   "IBBI": {
@@ -31,14 +31,15 @@
    "added": 0,
    "failures": 0
   },
-  "IRDAI": {
-   "ok": false,
-   "error": "IRDAI: no circulars found (page layout may have changed)",
-   "failures": 3
-  },
   "NFRA": {
    "ok": true,
    "found": 6,
+   "added": 0,
+   "failures": 0
+  },
+  "IRDAI": {
+   "ok": true,
+   "found": 20,
    "added": 0,
    "failures": 0
   },
@@ -62,6 +63,76 @@
   }
  },
  "items": [
+  {
+   "id": "14d8908bd700",
+   "source": "RBI",
+   "date": "2026-12-22",
+   "text": "Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0"
+  },
+  {
+   "id": "2e929da59df5",
+   "source": "RBI",
+   "date": "2026-12-22",
+   "text": "Reserve Bank of India (Local Area Banks - Governance) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13798&Mode=0"
+  },
+  {
+   "id": "46152f4bb45f",
+   "source": "RBI",
+   "date": "2026-12-22",
+   "text": "Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0"
+  },
+  {
+   "id": "52bdeab8cd91",
+   "source": "RBI",
+   "date": "2026-12-22",
+   "text": "Reserve Bank of India (Payments Banks - Governance) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13797&Mode=0"
+  },
+  {
+   "id": "70cd5ab630c1",
+   "source": "RBI",
+   "date": "2026-12-22",
+   "text": "Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0"
+  },
+  {
+   "id": "8b5c040a5985",
+   "source": "RBI",
+   "date": "2026-12-22",
+   "text": "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0"
+  },
+  {
+   "id": "93177436de78",
+   "source": "RBI",
+   "date": "2026-12-22",
+   "text": "Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13803&Mode=0"
+  },
+  {
+   "id": "a80d244c44db",
+   "source": "RBI",
+   "date": "2026-12-22",
+   "text": "Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0"
+  },
+  {
+   "id": "afb64b916fcf",
+   "source": "RBI",
+   "date": "2026-12-22",
+   "text": "Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13796&Mode=0"
+  },
+  {
+   "id": "c56aeb4c6d82",
+   "source": "RBI",
+   "date": "2026-12-22",
+   "text": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0"
+  },
   {
    "id": "69a1a04953ca",
    "source": "RBI",
@@ -89,6 +160,13 @@
    "date": "2026-12-18",
    "text": "Common Advertisement Code for Specified SEBI Regulated Entities",
    "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/common-advertisement-code-for-specified-sebi-regulated-entities_106360.html"
+  },
+  {
+   "id": "c130da30226b",
+   "source": "SEBI",
+   "date": "2026-12-18",
+   "text": "Judgment dated 18.12.2026 passed by the Hon’ble SEBI Special Court, Mumbai in SEBI Special Case No. 58 of 2016 - SEBI v. Prakash Ceramics Limited & Anr.",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/judgment-dated-18-12-2026-passed-by-the-hon-ble-sebi-special-court-mumbai-in-sebi-special-case-no-58-of-2016-sebi-v-prakash-ceramics-limited-and-anr-_106390.html"
   },
   {
    "id": "fd16894f1814",
@@ -427,41 +505,6 @@
    "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-156-2026.pdf"
   },
   {
-   "id": "11a3b9f5f928",
-   "source": "RBI",
-   "date": "2026-12-04",
-   "text": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0"
-  },
-  {
-   "id": "388d2a4aec7f",
-   "source": "RBI",
-   "date": "2026-12-04",
-   "text": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0"
-  },
-  {
-   "id": "5ea42572f7b9",
-   "source": "RBI",
-   "date": "2026-12-04",
-   "text": "Liquidity Adjustment Facility- Change in rates",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&Mode=0"
-  },
-  {
-   "id": "8a00a5284b4b",
-   "source": "RBI",
-   "date": "2026-12-04",
-   "text": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0"
-  },
-  {
-   "id": "dc5c0151273d",
-   "source": "RBI",
-   "date": "2026-12-04",
-   "text": "Standing Liquidity Facility for Primary Dealers",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0"
-  },
-  {
    "id": "1cddb7301457",
    "source": "SEBI",
    "date": "2026-12-04",
@@ -481,20 +524,6 @@
    "date": "2026-12-03",
    "text": "Appointment of Shri Rahul Madan as Chairperson of Insolvency and Bankruptcy Board of India.",
    "url": "https://ibbi.gov.in/uploads/whatsnew/ae9ad38339398c89672318fd5cbc72cb.pdf"
-  },
-  {
-   "id": "3859b914d883",
-   "source": "RBI",
-   "date": "2026-12-03",
-   "text": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0"
-  },
-  {
-   "id": "d8bbf55d966d",
-   "source": "RBI",
-   "date": "2026-12-03",
-   "text": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0"
   },
   {
    "id": "0290562378e0",
@@ -574,13 +603,6 @@
    "url": "https://taxinformation.cbic.gov.in/"
   },
   {
-   "id": "0322a5f8c7d0",
-   "source": "SEBI",
-   "date": "2026-12-01",
-   "text": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
-   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html"
-  },
-  {
    "id": "567128414b6b",
    "source": "Income Tax",
    "date": "2026-11-30",
@@ -593,27 +615,6 @@
    "date": "2026-11-30",
    "text": "CBDT has notified Form No. 180A for the New Development Bank (NDB) to furnish annual information for claiming exemption under Schedule VII [Table: Sl. No. 49] of the Income-tax Act, 2025, vide Notification No. 155/2026 dated 27 November 2026, by inserting Rule 288A in the Income-tax Rules, 2026, with effect from the date of publication in the Official Gazette.",
    "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-155-2026.pdf"
-  },
-  {
-   "id": "801310d4b127",
-   "source": "RBI",
-   "date": "2026-11-30",
-   "text": "Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0"
-  },
-  {
-   "id": "90293064655c",
-   "source": "RBI",
-   "date": "2026-11-30",
-   "text": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13771&Mode=0"
-  },
-  {
-   "id": "c83f1f607117",
-   "source": "RBI",
-   "date": "2026-11-30",
-   "text": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0"
   },
   {
    "id": "109b787e9bee",
