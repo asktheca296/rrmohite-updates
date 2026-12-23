@@ -1,13 +1,7 @@
 {
- "checked": "2026-12-23T01:27:06.871Z",
+ "checked": "2026-12-23T10:14:18.218Z",
  "sources": {
   "Income Tax": {
-   "ok": true,
-   "found": 10,
-   "added": 0,
-   "failures": 0
-  },
-  "ICAI": {
    "ok": true,
    "found": 10,
    "added": 0,
@@ -19,15 +13,15 @@
    "added": 0,
    "failures": 0
   },
-  "SEBI": {
+  "ICAI": {
    "ok": true,
-   "found": 7,
+   "found": 10,
    "added": 0,
    "failures": 0
   },
-  "IBBI": {
+  "SEBI": {
    "ok": true,
-   "found": 5,
+   "found": 7,
    "added": 0,
    "failures": 0
   },
@@ -37,15 +31,21 @@
    "added": 0,
    "failures": 0
   },
-  "IRDAI": {
+  "IBBI": {
    "ok": true,
-   "found": 20,
+   "found": 5,
    "added": 0,
    "failures": 0
   },
   "IFSCA": {
    "ok": true,
    "found": 50,
+   "added": 0,
+   "failures": 0
+  },
+  "IRDAI": {
+   "ok": true,
+   "found": 20,
    "added": 0,
    "failures": 0
   },
