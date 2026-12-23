@@ -1,7 +1,23 @@
 {
- "checked": "2026-12-23T10:14:18.218Z",
+ "checked": "2026-12-23T19:03:11.706Z",
  "sources": {
   "Income Tax": {
+   "ok": true,
+   "found": 10,
+   "added": 0,
+   "failures": 0
+  },
+  "GST": {
+   "ok": false,
+   "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+   "failures": 1
+  },
+  "Customs": {
+   "ok": false,
+   "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+   "failures": 1
+  },
+  "ICAI": {
    "ok": true,
    "found": 10,
    "added": 0,
@@ -13,16 +29,10 @@
    "added": 0,
    "failures": 0
   },
-  "ICAI": {
-   "ok": true,
-   "found": 10,
-   "added": 0,
-   "failures": 0
-  },
   "SEBI": {
    "ok": true,
-   "found": 7,
-   "added": 0,
+   "found": 5,
+   "added": 1,
    "failures": 0
   },
   "NFRA": {
@@ -37,32 +47,27 @@
    "added": 0,
    "failures": 0
   },
-  "IFSCA": {
-   "ok": true,
-   "found": 50,
-   "added": 0,
-   "failures": 0
-  },
   "IRDAI": {
    "ok": true,
    "found": 20,
    "added": 0,
    "failures": 0
   },
-  "GST": {
+  "IFSCA": {
    "ok": true,
-   "found": 1304,
-   "added": 0,
-   "failures": 0
-  },
-  "Customs": {
-   "ok": true,
-   "found": 3914,
+   "found": 50,
    "added": 0,
    "failures": 0
   }
  },
  "items": [
+  {
+   "id": "aaa63b451c25",
+   "source": "SEBI",
+   "date": "2026-12-23",
+   "text": "Framework for deployment of funds by Clearing Corporations",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html"
+  },
   {
    "id": "be62ac081312",
    "source": "IFSCA",
@@ -573,13 +578,6 @@
    "date": "2026-12-03",
    "text": "Order in respect of Ms. Manju Shivkrishna Damani in the matter of Brightcom Group Limited",
    "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-ms-manju-shivkrishna-damani-in-the-matter-of-brightcom-group-limited_106050.html"
-  },
-  {
-   "id": "94145c33acec",
-   "source": "SEBI",
-   "date": "2026-12-03",
-   "text": "Review of Framework related to exit offer in case of change in sponsor for REITs",
-   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html"
   },
   {
    "id": "95d5d9e628b4",
