@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T19:03:11.706Z",
+ "checked": "2026-12-24T01:30:27.023Z",
  "sources": {
   "Income Tax": {
    "ok": true,
@@ -10,12 +10,12 @@
   "GST": {
    "ok": false,
    "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-   "failures": 1
+   "failures": 2
   },
   "Customs": {
    "ok": false,
    "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-   "failures": 1
+   "failures": 2
   },
   "ICAI": {
    "ok": true,
@@ -32,7 +32,7 @@
   "SEBI": {
    "ok": true,
    "found": 5,
-   "added": 1,
+   "added": 0,
    "failures": 0
   },
   "NFRA": {
