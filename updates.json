@@ -1,13 +1,13 @@
 {
- "checked": "2026-12-24T10:30:22.923Z",
+ "checked": "2026-12-24T18:50:44.777Z",
  "sources": {
-  "Income Tax": {
+  "RBI": {
    "ok": true,
    "found": 10,
-   "added": 0,
+   "added": 3,
    "failures": 0
   },
-  "RBI": {
+  "Income Tax": {
    "ok": true,
    "found": 10,
    "added": 0,
@@ -16,22 +16,12 @@
   "ICAI": {
    "ok": true,
    "found": 10,
-   "added": 0,
+   "added": 1,
    "failures": 0
   },
-  "Customs": {
-   "ok": false,
-   "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-   "failures": 3
-  },
-  "GST": {
-   "ok": false,
-   "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-   "failures": 3
-  },
-  "NFRA": {
+  "SEBI": {
    "ok": true,
-   "found": 6,
+   "found": 5,
    "added": 0,
    "failures": 0
   },
@@ -41,9 +31,9 @@
    "added": 0,
    "failures": 0
   },
-  "SEBI": {
+  "NFRA": {
    "ok": true,
-   "found": 5,
+   "found": 6,
    "added": 0,
    "failures": 0
   },
@@ -56,11 +46,58 @@
   "IFSCA": {
    "ok": true,
    "found": 50,
+   "added": 1,
+   "failures": 0
+  },
+  "GST": {
+   "ok": true,
+   "found": 1304,
+   "added": 0,
+   "failures": 0
+  },
+  "Customs": {
+   "ok": true,
+   "found": 3914,
    "added": 0,
    "failures": 0
   }
  },
  "items": [
+  {
+   "id": "f278b9fbb145",
+   "source": "ICAI",
+   "date": "2026-12-24",
+   "text": "Announcement regarding Phase IV of the Peer Review Mandates",
+   "url": "https://resource.cdn.icai.org/95577prbphase4.pdf"
+  },
+  {
+   "id": "7e596a7788ca",
+   "source": "IFSCA",
+   "date": "2026-12-24",
+   "text": "Circular: Extension of timeline for obtaining International Securities Identification Numbers (ISINs) from a recognised depository in IFSC",
+   "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=96e7bcfa2a4692dcc04060412e113a9c&fileName=Extension_of_timeline_for_ISIN_transfer___Approved_20261224_0600.pdf&TitleName=Circular"
+  },
+  {
+   "id": "04f1c7df5f4a",
+   "source": "RBI",
+   "date": "2026-12-24",
+   "text": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0"
+  },
+  {
+   "id": "2de4e1a79586",
+   "source": "RBI",
+   "date": "2026-12-24",
+   "text": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0"
+  },
+  {
+   "id": "66e7183e5d02",
+   "source": "RBI",
+   "date": "2026-12-24",
+   "text": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0"
+  },
   {
    "id": "aaa63b451c25",
    "source": "SEBI",
@@ -384,20 +421,6 @@
    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0"
   },
   {
-   "id": "b1de867c605c",
-   "source": "RBI",
-   "date": "2026-12-10",
-   "text": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0"
-  },
-  {
-   "id": "bc1f31d5a71c",
-   "source": "RBI",
-   "date": "2026-12-10",
-   "text": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0"
-  },
-  {
    "id": "3a07ee304864",
    "source": "SEBI",
    "date": "2026-12-10",
@@ -410,13 +433,6 @@
    "date": "2026-12-09",
    "text": "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.",
    "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf"
-  },
-  {
-   "id": "e0092ba46202",
-   "source": "RBI",
-   "date": "2026-12-08",
-   "text": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0"
   },
   {
    "id": "18ded0306b55",
@@ -1292,13 +1308,6 @@
    "date": "2026-09-11",
    "text": "Circular: Extension of validity of expired placement memorandum – reg",
    "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d0459999d2857&fileName=Circular_on_Extension_of_validity_of_expired_PPMs_20260911_0710.pdf&TitleName=Circular"
-  },
-  {
-   "id": "144f5cb00d8a",
-   "source": "IFSCA",
-   "date": "2026-09-08",
-   "text": "Circular: Amendment to the Circular titled “Master Circular for Credit Rating Agencies in the IFSC”",
-   "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d0459998ab198&fileName=Amendment_to_the_Circular_titled_%E2%80%9CMaster_Circular_for_Credit_Rating_Agencies_in_the_IFSC__1__20260908_0616.pdf&TitleName=Circular"
   },
   {
    "id": "0ae9b686b598",
