@@ -1,13 +1,13 @@
 {
- "checked": "2026-12-25T10:42:11.110Z",
+ "checked": "2026-12-25T18:46:10.462Z",
  "sources": {
-  "Income Tax": {
+  "RBI": {
    "ok": true,
    "found": 10,
    "added": 0,
    "failures": 0
   },
-  "RBI": {
+  "Income Tax": {
    "ok": true,
    "found": 10,
    "added": 0,
@@ -31,15 +31,15 @@
    "added": 0,
    "failures": 0
   },
-  "IRDAI": {
-   "ok": true,
-   "found": 20,
-   "added": 0,
-   "failures": 0
-  },
   "SEBI": {
    "ok": true,
    "found": 5,
+   "added": 0,
+   "failures": 0
+  },
+  "IRDAI": {
+   "ok": true,
+   "found": 20,
    "added": 0,
    "failures": 0
   },
