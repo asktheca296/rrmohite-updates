@@ -1,13 +1,7 @@
 {
- "checked": "2026-12-26T17:42:33.070Z",
+ "checked": "2026-12-26T21:56:57.323Z",
  "sources": {
   "Income Tax": {
-   "ok": true,
-   "found": 10,
-   "added": 0,
-   "failures": 0
-  },
-  "RBI": {
    "ok": true,
    "found": 10,
    "added": 0,
@@ -22,6 +16,12 @@
   "SEBI": {
    "ok": true,
    "found": 5,
+   "added": 0,
+   "failures": 0
+  },
+  "RBI": {
+   "ok": true,
+   "found": 10,
    "added": 0,
    "failures": 0
   },
