@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T13:28:00.311Z",
+ "checked": "2026-12-27T19:50:49.682Z",
  "sources": {
   "Income Tax": {
    "ok": true,
@@ -13,15 +13,15 @@
    "added": 0,
    "failures": 0
   },
-  "NFRA": {
-   "ok": true,
-   "found": 6,
-   "added": 0,
-   "failures": 0
-  },
   "RBI": {
    "ok": true,
    "found": 10,
+   "added": 0,
+   "failures": 0
+  },
+  "NFRA": {
+   "ok": true,
+   "found": 6,
    "added": 0,
    "failures": 0
   },
@@ -34,6 +34,12 @@
   "IBBI": {
    "ok": true,
    "found": 5,
+   "added": 0,
+   "failures": 0
+  },
+  "IRDAI": {
+   "ok": true,
+   "found": 20,
    "added": 0,
    "failures": 0
   },
@@ -54,11 +60,6 @@
    "found": 3914,
    "added": 0,
    "failures": 0
-  },
-  "IRDAI": {
-   "ok": false,
-   "error": "The operation was aborted due to timeout",
-   "failures": 1
   }
  },
  "items": [
