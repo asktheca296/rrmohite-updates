@@ -1,13 +1,7 @@
 {
- "checked": "2026-12-28T11:41:21.394Z",
+ "checked": "2026-12-28T22:34:13.646Z",
  "sources": {
   "Income Tax": {
-   "ok": true,
-   "found": 10,
-   "added": 0,
-   "failures": 0
-  },
-  "ICAI": {
    "ok": true,
    "found": 10,
    "added": 0,
@@ -19,6 +13,18 @@
    "added": 0,
    "failures": 0
   },
+  "ICAI": {
+   "ok": true,
+   "found": 10,
+   "added": 2,
+   "failures": 0
+  },
+  "SEBI": {
+   "ok": true,
+   "found": 5,
+   "added": 0,
+   "failures": 0
+  },
   "NFRA": {
    "ok": true,
    "found": 6,
@@ -26,12 +32,6 @@
    "failures": 0
   },
   "IBBI": {
-   "ok": true,
-   "found": 5,
-   "added": 0,
-   "failures": 0
-  },
-  "SEBI": {
    "ok": true,
    "found": 5,
    "added": 0,
@@ -63,6 +63,20 @@
   }
  },
  "items": [
+  {
+   "id": "911be1d69747",
+   "source": "ICAI",
+   "date": "2026-12-28",
+   "text": "Announcement regarding Peer Review Guidelines 2026",
+   "url": "https://www.icai.org/post/prb-guidelines-2026"
+  },
+  {
+   "id": "eea7944eecd8",
+   "source": "ICAI",
+   "date": "2026-12-28",
+   "text": "Draft Bank Branch Auditors' Panel (MEF) for the year 2026-27",
+   "url": "https://www.icai.org/post/mefp2026-27"
+  },
   {
    "id": "f278b9fbb145",
    "source": "ICAI",
