@@ -1,59 +1,166 @@
 {
- "checked": "2026-12-29T07:16:08.043Z",
+ "checked": "2026-12-29T17:20:14.871Z",
  "sources": {
   "Income Tax": {
+   "ok": true,
+   "found": 10,
+   "added": 2,
+   "failures": 0
+  },
+  "RBI": {
+   "ok": true,
+   "found": 10,
+   "added": 10,
+   "failures": 0
+  },
+  "ICAI": {
    "ok": true,
    "found": 10,
    "added": 0,
    "failures": 0
   },
-  "IFSCA": {
-   "ok": false,
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: ifsca.gov.in:443, timeout: 10000ms))",
-   "failures": 1
+  "SEBI": {
+   "ok": true,
+   "found": 4,
+   "added": 1,
+   "failures": 0
   },
   "IBBI": {
-   "ok": false,
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: ibbi.gov.in:443, timeout: 10000ms))",
-   "failures": 1
-  },
-  "IRDAI": {
-   "ok": false,
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: irdai.gov.in:443, timeout: 10000ms))",
-   "failures": 1
+   "ok": true,
+   "found": 5,
+   "added": 0,
+   "failures": 0
   },
   "NFRA": {
-   "ok": false,
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: nfra.gov.in:443, timeout: 10000ms))",
-   "failures": 1
+   "ok": true,
+   "found": 6,
+   "added": 0,
+   "failures": 0
   },
-  "ICAI": {
-   "ok": false,
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: www.icai.org:443, timeout: 10000ms))",
-   "failures": 1
+  "IRDAI": {
+   "ok": true,
+   "found": 20,
+   "added": 0,
+   "failures": 0
   },
-  "SEBI": {
-   "ok": false,
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: www.sebi.gov.in:443, timeout: 10000ms))",
-   "failures": 1
-  },
-  "RBI": {
-   "ok": false,
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: www.rbi.org.in:443, timeout: 10000ms))",
-   "failures": 1
-  },
-  "Customs": {
-   "ok": false,
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: taxinformation.cbic.gov.in:443, timeout: 10000ms))",
-   "failures": 1
+  "IFSCA": {
+   "ok": true,
+   "found": 50,
+   "added": 0,
+   "failures": 0
   },
   "GST": {
-   "ok": false,
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: taxinformation.cbic.gov.in:443, timeout: 10000ms))",
-   "failures": 1
+   "ok": true,
+   "found": 1304,
+   "added": 0,
+   "failures": 0
+  },
+  "Customs": {
+   "ok": true,
+   "found": 3915,
+   "added": 1,
+   "failures": 0
   }
  },
  "items": [
+  {
+   "id": "1936f9f11c9f",
+   "source": "Income Tax",
+   "date": "2026-12-29",
+   "text": "CBDT, through the Directorate of Income Tax (Systems), has notified the procedure for registration and submission of statements reporting crypto-asset transactions in Form No. 167, under Section 509 of the Income-tax Act, 2025, read with Rule 243 of the Income-tax Rules, 2026, vide Notification No. 5 of 2026 dated 14th December 2026. The notification prescribes registration on the Reporting Portal, generation of ITDREIN, appointment of a Designated Director, digital submission of statements, and procedures for correction and deletion of reports. The statement must be furnished annually by 31st May of the following calendar year, effective from 14th December 2026.",
+   "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-No-5-of-2026-Procedure-for-registration.pdf####"
+  },
+  {
+   "id": "c86cb39696c9",
+   "source": "Income Tax",
+   "date": "2026-12-29",
+   "text": "CBDT, through the Directorate of Income Tax (Systems), has notified the procedure for registration and submission of the Statement of Reportable Account in Form No. 166, under Section 508 of the Income-tax Act, 2025, read with Rule 239 of the Income-tax Rules, 2026. The notification prescribes registration on the Reporting Portal, generation of ITDREIN, appointment of a Designated Director, digital submission of statements, and procedures for correction and deletion of reports. Existing registrations under Form No. 61B will remain valid. The statement must be furnished annually by 31st May of the following calendar year, while reporting for CY 2025 and earlier years will continue under Form No. 61B.",
+   "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-No-4-of-2026-Procedure-for-registration.pdf#####"
+  },
+  {
+   "id": "10562f595a6b",
+   "source": "RBI",
+   "date": "2026-12-29",
+   "text": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0"
+  },
+  {
+   "id": "6f6cc45c5fed",
+   "source": "RBI",
+   "date": "2026-12-29",
+   "text": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0"
+  },
+  {
+   "id": "72d3bbd683c4",
+   "source": "RBI",
+   "date": "2026-12-29",
+   "text": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0"
+  },
+  {
+   "id": "9a0102ac444a",
+   "source": "RBI",
+   "date": "2026-12-29",
+   "text": "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0"
+  },
+  {
+   "id": "9c80fbba46ba",
+   "source": "RBI",
+   "date": "2026-12-29",
+   "text": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0"
+  },
+  {
+   "id": "a362ef582701",
+   "source": "RBI",
+   "date": "2026-12-29",
+   "text": "Government Sponsored Schemes - Implementation",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0"
+  },
+  {
+   "id": "c56cd9ea2e49",
+   "source": "RBI",
+   "date": "2026-12-29",
+   "text": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0"
+  },
+  {
+   "id": "d322bac2ba0b",
+   "source": "RBI",
+   "date": "2026-12-29",
+   "text": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0"
+  },
+  {
+   "id": "d6f255b6d4a8",
+   "source": "RBI",
+   "date": "2026-12-29",
+   "text": "Customer Service by Authorised Persons – Cross-border Transactions",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0"
+  },
+  {
+   "id": "f93382ca538d",
+   "source": "RBI",
+   "date": "2026-12-29",
+   "text": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0"
+  },
+  {
+   "id": "0c65a7fcb93f",
+   "source": "SEBI",
+   "date": "2026-12-29",
+   "text": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html"
+  },
+  {
+   "id": "6dec84b4aa16",
+   "source": "Customs",
+   "date": "2026-12-28",
+   "text": "Circular 58/2026: Revision of the framework of granting Port Clearance to vessels u/s 42 of the Customs Act, 1962- Ease of doing Business, 2026",
+   "url": "https://taxinformation.cbic.gov.in/"
+  },
   {
    "id": "911be1d69747",
    "source": "ICAI",
@@ -307,55 +414,6 @@
    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0"
   },
   {
-   "id": "1632997076bb",
-   "source": "RBI",
-   "date": "2026-12-15",
-   "text": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0"
-  },
-  {
-   "id": "5695cfa809a5",
-   "source": "RBI",
-   "date": "2026-12-15",
-   "text": "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0"
-  },
-  {
-   "id": "6e6bb5144dc4",
-   "source": "RBI",
-   "date": "2026-12-15",
-   "text": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0"
-  },
-  {
-   "id": "80cf1cba2398",
-   "source": "RBI",
-   "date": "2026-12-15",
-   "text": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0"
-  },
-  {
-   "id": "8a76497c8826",
-   "source": "RBI",
-   "date": "2026-12-15",
-   "text": "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0"
-  },
-  {
-   "id": "9e8468c4d9f6",
-   "source": "RBI",
-   "date": "2026-12-15",
-   "text": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0"
-  },
-  {
-   "id": "e725a5804064",
-   "source": "RBI",
-   "date": "2026-12-15",
-   "text": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0"
-  },
-  {
    "id": "7f0419a5199d",
    "source": "SEBI",
    "date": "2026-12-15",
@@ -403,27 +461,6 @@
    "date": "2026-12-10",
    "text": "Circular 55/2026: Clarification regarding the relevant date for determining the eligibility and applicable rates under RoDTEP/RoSCTL schemes -reg.",
    "url": "https://taxinformation.cbic.gov.in/"
-  },
-  {
-   "id": "38acf6ffd16b",
-   "source": "RBI",
-   "date": "2026-12-10",
-   "text": "Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0"
-  },
-  {
-   "id": "94a64cde5282",
-   "source": "RBI",
-   "date": "2026-12-10",
-   "text": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0"
-  },
-  {
-   "id": "a8823f5a586f",
-   "source": "RBI",
-   "date": "2026-12-10",
-   "text": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0"
   },
   {
    "id": "3a07ee304864",
@@ -592,13 +629,6 @@
    "date": "2026-12-03",
    "text": "Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs",
    "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-threshold-for-unitholder-approval-for-conversion-of-private-listed-invit-into-public-invit-and-review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-invits_84285.html"
-  },
-  {
-   "id": "4f5536b6eaa8",
-   "source": "SEBI",
-   "date": "2026-12-03",
-   "text": "Order in respect of Ms. Manju Shivkrishna Damani in the matter of Brightcom Group Limited",
-   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-ms-manju-shivkrishna-damani-in-the-matter-of-brightcom-group-limited_106050.html"
   },
   {
    "id": "95d5d9e628b4",
@@ -1238,13 +1268,6 @@
    "url": "https://taxinformation.cbic.gov.in/"
   },
   {
-   "id": "7096b1cfe08f",
-   "source": "Customs",
-   "date": "2026-09-24",
-   "text": "Circular 42/2026: Mandatory additional qualifiers in export declarations in respect of certain textile products w.e.f 01.11.2026.",
-   "url": "https://taxinformation.cbic.gov.in/"
-  },
-  {
    "id": "5908c722aa27",
    "source": "Income Tax",
    "date": "2026-09-24",
@@ -1287,13 +1310,6 @@
    "url": "https://irdai.gov.in/document-detail?documentId=9847756"
   },
   {
-   "id": "6391867b4b91",
-   "source": "Income Tax",
-   "date": "2026-09-21",
-   "text": "CBDT has issued Notification No. 3 of 2026 notifying the Procedure for registration of reporting person/entity and submission of Form No. 98 as per rule 160 of the Income-tax Rules, 2026.",
-   "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-09/Notification-3-of-2026.pdf"
-  },
-  {
    "id": "967d901704db",
    "source": "IFSCA",
    "date": "2026-09-18",
@@ -1313,13 +1329,6 @@
    "date": "2026-09-11",
    "text": "Circular: Extension of validity of expired placement memorandum – reg",
    "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d0459999d2857&fileName=Circular_on_Extension_of_validity_of_expired_PPMs_20260911_0710.pdf&TitleName=Circular"
-  },
-  {
-   "id": "0ae9b686b598",
-   "source": "Income Tax",
-   "date": "2026-09-01",
-   "text": "CBDT has issued Notification No. 114/2026 [F. No. 370142/18/2026-TPL], notifying the rules and prescribed forms under the Foreign Assets of Small Taxpayers Disclosure Scheme, 2026.",
-   "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-08/Notification%20114.pdf"
   },
   {
    "id": "21e9eaacf8aa",
