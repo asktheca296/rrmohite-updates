@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T06:39:07.701Z",
+ "checked": "2026-12-30T21:30:56.229Z",
  "sources": {
   "Income Tax": {
    "ok": true,
@@ -13,6 +13,18 @@
    "added": 0,
    "failures": 0
   },
+  "RBI": {
+   "ok": true,
+   "found": 10,
+   "added": 0,
+   "failures": 0
+  },
+  "SEBI": {
+   "ok": true,
+   "found": 8,
+   "added": 5,
+   "failures": 0
+  },
   "NFRA": {
    "ok": true,
    "found": 6,
@@ -21,25 +33,13 @@
   },
   "IBBI": {
    "ok": true,
-   "found": 5,
-   "added": 0,
-   "failures": 0
-  },
-  "SEBI": {
-   "ok": true,
-   "found": 4,
-   "added": 0,
+   "found": 7,
+   "added": 3,
    "failures": 0
   },
   "IRDAI": {
    "ok": true,
    "found": 20,
-   "added": 0,
-   "failures": 0
-  },
-  "RBI": {
-   "ok": true,
-   "found": 10,
    "added": 0,
    "failures": 0
   },
@@ -57,12 +57,54 @@
   },
   "Customs": {
    "ok": true,
-   "found": 3915,
+   "found": 3916,
    "added": 1,
    "failures": 0
   }
  },
  "items": [
+  {
+   "id": "4054cefd0c09",
+   "source": "IBBI",
+   "date": "2026-12-30",
+   "text": "Provisional List of IPE as IPs prepared in accordance with 'The Panel of Insolvency Professionals Guidelines, 2026'. Any discrepancy, as may be observed, in this provisional list may be mailed only at ra.irp@ibbi.gov.in by the end of the day on 31st December 2026.",
+   "url": "https://ibbi.gov.in/uploads/whatsnew/028207ad1790a3a0c1653ac1faf3654a.pdf"
+  },
+  {
+   "id": "503c7b6d0e86",
+   "source": "IBBI",
+   "date": "2026-12-30",
+   "text": "Provisional List of IPs prepared in accordance with 'The Panel of Insolvency Professionals Guidelines, 2026'. Any discrepancy, as may be observed, in this provisional list may be mailed only at ra.irp@ibbi.gov.in by the end of the day on 31st December 2026.",
+   "url": "https://ibbi.gov.in/uploads/whatsnew/c3c2e9b03df838790be0babeeddcd0ab.pdf"
+  },
+  {
+   "id": "d66df16c8911",
+   "source": "IBBI",
+   "date": "2026-12-30",
+   "text": "Further extension of time for filing Forms to monitor insolvency resolution processes for Personal Guarantors to Corporate Debtors under the Insolvency and Bankruptcy Code, 2016, and the regulations made thereunder.",
+   "url": "https://ibbi.gov.in/uploads/legalframwork/32203326bc6d4824c2a64b041813e1ed.pdf"
+  },
+  {
+   "id": "b711512a80ed",
+   "source": "SEBI",
+   "date": "2026-12-30",
+   "text": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
+   "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-third-amendment-regulations-2026_106531.html"
+  },
+  {
+   "id": "de27521f86ce",
+   "source": "SEBI",
+   "date": "2026-12-30",
+   "text": "Order in Respect of Wealth Factor Proprietor Mr. Snehil Sharma",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-wealth-factor-proprietor-mr-snehil-sharma_106538.html"
+  },
+  {
+   "id": "e0d5168cf092",
+   "source": "Customs",
+   "date": "2026-12-29",
+   "text": "Notification 41/2026-Customs: Seeks to implement the sixth tranche of tariff concessions under the India–Australia Economic Cooperation and Trade Agreement (ECTA)",
+   "url": "https://taxinformation.cbic.gov.in/"
+  },
   {
    "id": "1936f9f11c9f",
    "source": "Income Tax",
@@ -153,6 +195,27 @@
    "date": "2026-12-29",
    "text": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
    "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html"
+  },
+  {
+   "id": "11c036fd74ff",
+   "source": "SEBI",
+   "date": "2026-12-29",
+   "text": "Securities and Exchange Board of India (Foreign Portfolio Investors) Regulations, 2019 [Last amended on December 29, 2026]",
+   "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-regulations-2019-last-amended-on-december-29-2026-_106543.html"
+  },
+  {
+   "id": "80e478de87ea",
+   "source": "SEBI",
+   "date": "2026-12-29",
+   "text": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
+   "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-second-amendment-regulations-2026_106533.html"
+  },
+  {
+   "id": "ed327e38f93e",
+   "source": "SEBI",
+   "date": "2026-12-29",
+   "text": "Securities and Exchange Board of India (Employees' Service) Regulations, 2001 [Last amended on December 29, 2026]",
+   "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-regulations-2001-last-amended-on-december-29-2026-_106530.html"
   },
   {
    "id": "6dec84b4aa16",
@@ -589,46 +652,11 @@
    "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html"
   },
   {
-   "id": "fd31c66b1638",
-   "source": "SEBI",
-   "date": "2026-12-04",
-   "text": "Conviction by the Special Court in the prosecution case SEBI vs. Four Season Farms Ltd. and Others (SEBI Spl Case No. 428/ 2014)",
-   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html"
-  },
-  {
    "id": "aefb34472bd1",
    "source": "IBBI",
    "date": "2026-12-03",
    "text": "Appointment of Shri Rahul Madan as Chairperson of Insolvency and Bankruptcy Board of India.",
    "url": "https://ibbi.gov.in/uploads/whatsnew/ae9ad38339398c89672318fd5cbc72cb.pdf"
-  },
-  {
-   "id": "0290562378e0",
-   "source": "SEBI",
-   "date": "2026-12-03",
-   "text": "General Remittance Order dated December 03, 2026 against Jalaj Agrawal (PAN: AUDPA0226H) in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited under RC No. 9304 of 2026",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-jalaj-agrawal-pan-audpa0226h-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-rc-no-93-_106046.html"
-  },
-  {
-   "id": "05a705ec21de",
-   "source": "SEBI",
-   "date": "2026-12-03",
-   "text": "Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs)",
-   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/additional-measures-to-strengthen-business-continuity-plan-bcp-and-disaster-recovery-dr-of-market-infrastructure-institutions-miis-_83903.html"
-  },
-  {
-   "id": "1aa25569d73e",
-   "source": "SEBI",
-   "date": "2026-12-03",
-   "text": "General Remittance Order dated December 03, 2026 against Manish Mishra (PAN: AMPPM6823L) and Aahuti Rasik Mistry (PAN: AMPPM6823L) jointly and severally in the matter of Sadhna Broadcast Limited under RC No. 9300 of 2026",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html"
-  },
-  {
-   "id": "4c4d973e8e63",
-   "source": "SEBI",
-   "date": "2026-12-03",
-   "text": "Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs",
-   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-threshold-for-unitholder-approval-for-conversion-of-private-listed-invit-into-public-invit-and-review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-invits_84285.html"
   },
   {
    "id": "95d5d9e628b4",
@@ -1259,13 +1287,6 @@
    "date": "2026-09-25",
    "text": "Circular: Framework for differential distribution in Venture Capital Schemes and Restricted Schemes to facilitate blended finance and other fund structures",
    "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999d9838b&fileName=Regulatory_Framework_for_Differential_Distribution_final_20260925_0214.pdf&TitleName=Circular"
-  },
-  {
-   "id": "0fc2e5bb0286",
-   "source": "Customs",
-   "date": "2026-09-24",
-   "text": "Circular 43/2026: Application of Section 28DA of the Customs Act, 1962 and CAROTAR, 2020 consistent with the Rules of Origin under Trade Agreements",
-   "url": "https://taxinformation.cbic.gov.in/"
   },
   {
    "id": "5908c722aa27",
