@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T23:40:51.404Z",
+ "checked": "2026-12-31T06:34:36.584Z",
  "sources": {
   "Income Tax": {
    "ok": true,
@@ -15,20 +15,14 @@
   },
   "SEBI": {
    "ok": true,
-   "found": 8,
-   "added": 0,
+   "found": 13,
+   "added": 6,
    "failures": 0
   },
   "ICAI": {
    "ok": false,
    "error": "ICAI: list not found",
-   "failures": 1
-  },
-  "IBBI": {
-   "ok": true,
-   "found": 7,
-   "added": 0,
-   "failures": 0
+   "failures": 2
   },
   "NFRA": {
    "ok": true,
@@ -39,6 +33,12 @@
   "IRDAI": {
    "ok": true,
    "found": 20,
+   "added": 0,
+   "failures": 0
+  },
+  "IBBI": {
+   "ok": true,
+   "found": 7,
    "added": 0,
    "failures": 0
   },
@@ -62,6 +62,48 @@
   }
  },
  "items": [
+  {
+   "id": "5ae0cb1dcd6a",
+   "source": "SEBI",
+   "date": "2026-12-31",
+   "text": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026",
+   "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-fourth-amendment-regulations-2026_106562.html"
+  },
+  {
+   "id": "6122b2ffe6f0",
+   "source": "SEBI",
+   "date": "2026-12-31",
+   "text": "Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026",
+   "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-second-amendment-regulations-2026_106564.html"
+  },
+  {
+   "id": "6a67592535d1",
+   "source": "SEBI",
+   "date": "2026-12-31",
+   "text": "Securities and Exchange Board of India (Depositories and Participants) (Amendment) Regulations, 2026",
+   "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-depositories-and-participants-amendment-regulations-2026-_106550.html"
+  },
+  {
+   "id": "6e8f97eadb7b",
+   "source": "SEBI",
+   "date": "2026-12-31",
+   "text": "Securities and Exchange Board of India (Custodian) (Second Amendment) Regulations, 2026",
+   "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-custodian-second-amendment-regulations-2026_106551.html"
+  },
+  {
+   "id": "b19e0b4f7025",
+   "source": "SEBI",
+   "date": "2026-12-31",
+   "text": "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026",
+   "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-amendment-regulations-2026_106553.html"
+  },
+  {
+   "id": "e1fff1b4e1dc",
+   "source": "SEBI",
+   "date": "2026-12-31",
+   "text": "Securities and Exchange Board of India (Alternative Investment Funds) (Fourth Amendment) Regulations, 2026",
+   "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-alternative-investment-funds-fourth-amendment-regulations-2026_106555.html"
+  },
   {
    "id": "4054cefd0c09",
    "source": "IBBI",
@@ -525,34 +567,6 @@
    "url": "https://taxinformation.cbic.gov.in/"
   },
   {
-   "id": "3a07ee304864",
-   "source": "SEBI",
-   "date": "2026-12-10",
-   "text": "List of Properties of Pancard Clubs Limited group",
-   "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/list%20of%20properties%20of%20Pancard_p.pdf"
-  },
-  {
-   "id": "af3c2661b492",
-   "source": "SEBI",
-   "date": "2026-12-09",
-   "text": "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.",
-   "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf"
-  },
-  {
-   "id": "18ded0306b55",
-   "source": "SEBI",
-   "date": "2026-12-08",
-   "text": "SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert",
-   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html"
-  },
-  {
-   "id": "b63dec2f8801",
-   "source": "SEBI",
-   "date": "2026-12-08",
-   "text": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
-   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html"
-  },
-  {
    "id": "d6376b5d7831",
    "source": "ICAI",
    "date": "2026-12-07",
@@ -602,13 +616,6 @@
    "url": "https://www.incometax.gov.in/iec/foportal/latest-news"
   },
   {
-   "id": "3fc94d01ab52",
-   "source": "SEBI",
-   "date": "2026-12-07",
-   "text": "Certificate of Completion issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances.",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-of-completion-issued-under-rc-no-4382-of-2021-drawn-against-ankit-yarns-limited-in-the-matter-of-failure-to-obtain-scores-authentication-and-redress-investor-grievances-_106106.html"
-  },
-  {
    "id": "130dea176949",
    "source": "Customs",
    "date": "2026-12-04",
@@ -642,13 +649,6 @@
    "date": "2026-12-04",
    "text": "CBDT has notified Form No. 173B for non-residents to furnish annual information for claiming exemption under Schedule IV [Table: Sl. No. 13B] of the Income-tax Act, 2025, vide Notification No. 156/2026 dated 30 November 2026, by inserting Rule 281B in the Income-tax Rules, 2026, with effect from the date of publication in the Official Gazette.",
    "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-156-2026.pdf"
-  },
-  {
-   "id": "1cddb7301457",
-   "source": "SEBI",
-   "date": "2026-12-04",
-   "text": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI v. Avadhut Sathe Trading Academy Pvt. Ltd. & Anr. (Special Case 1376/2026)",
-   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html"
   },
   {
    "id": "aefb34472bd1",
