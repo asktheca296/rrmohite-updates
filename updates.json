@@ -1,28 +1,28 @@
 {
- "checked": "2026-12-31T06:34:36.584Z",
+ "checked": "2026-12-31T17:16:48.872Z",
  "sources": {
   "Income Tax": {
    "ok": true,
    "found": 10,
-   "added": 0,
-   "failures": 0
-  },
-  "RBI": {
-   "ok": true,
-   "found": 10,
-   "added": 0,
-   "failures": 0
-  },
-  "SEBI": {
-   "ok": true,
-   "found": 13,
-   "added": 6,
+   "added": 1,
    "failures": 0
   },
   "ICAI": {
    "ok": false,
    "error": "ICAI: list not found",
-   "failures": 2
+   "failures": 3
+  },
+  "RBI": {
+   "ok": true,
+   "found": 10,
+   "added": 1,
+   "failures": 0
+  },
+  "SEBI": {
+   "ok": true,
+   "found": 10,
+   "added": 0,
+   "failures": 0
   },
   "NFRA": {
    "ok": true,
@@ -30,16 +30,16 @@
    "added": 0,
    "failures": 0
   },
-  "IRDAI": {
-   "ok": true,
-   "found": 20,
-   "added": 0,
-   "failures": 0
-  },
   "IBBI": {
    "ok": true,
    "found": 7,
    "added": 0,
+   "failures": 0
+  },
+  "IRDAI": {
+   "ok": true,
+   "found": 20,
+   "added": 2,
    "failures": 0
   },
   "IFSCA": {
@@ -56,12 +56,40 @@
   },
   "Customs": {
    "ok": true,
-   "found": 3916,
-   "added": 0,
+   "found": 3922,
+   "added": 6,
    "failures": 0
   }
  },
  "items": [
+  {
+   "id": "053c1996c69c",
+   "source": "Income Tax",
+   "date": "2026-12-31",
+   "text": "CBDT has extended the deadline under the Foreign Assets of Small Taxpayers–Disclosure Scheme, 2026, from 31 December 2026 to 31 January 2027, vide Notification No. 169/2026 dated 30 December 2026, by amending Rule 2(4) of the Foreign Assets of Small Taxpayers–Disclosure Scheme Rules, 2026, with effect from the date of publication in the Official Gazette.",
+   "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification%20No.%20169.pdf#####"
+  },
+  {
+   "id": "19ec62dbaedd",
+   "source": "IRDAI",
+   "date": "2026-12-31",
+   "text": "Clarification Regarding Applicability of Tagging Requirements under IRDAI (Insurance Intermediaries) (Amendment) Regulations, 2026",
+   "url": "https://irdai.gov.in/document-detail?documentId=10201113"
+  },
+  {
+   "id": "8152445ab26a",
+   "source": "IRDAI",
+   "date": "2026-12-31",
+   "text": "Mode of remittance of Annual fees by Insurance Intermediaries through the designated online Fee portal of the Authority",
+   "url": "https://irdai.gov.in/document-detail?documentId=10203192"
+  },
+  {
+   "id": "2d7d1244b30c",
+   "source": "RBI",
+   "date": "2026-12-31",
+   "text": "Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13819&Mode=0"
+  },
   {
    "id": "5ae0cb1dcd6a",
    "source": "SEBI",
@@ -103,6 +131,48 @@
    "date": "2026-12-31",
    "text": "Securities and Exchange Board of India (Alternative Investment Funds) (Fourth Amendment) Regulations, 2026",
    "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-alternative-investment-funds-fourth-amendment-regulations-2026_106555.html"
+  },
+  {
+   "id": "23306a29ec1c",
+   "source": "Customs",
+   "date": "2026-12-30",
+   "text": "Notification 42/2026-Customs: Seeks to implement the second tranche of tariff concessions under the India–New Zealand Free Trade Agreement (FTA)",
+   "url": "https://taxinformation.cbic.gov.in/"
+  },
+  {
+   "id": "2cc29132297d",
+   "source": "Customs",
+   "date": "2026-12-30",
+   "text": "Notification 47/2026-Customs: Seeks to exempt imports of “Raw Sugar” from basic customs duty under the Registration Certificate mechanism up to 31st July, 2027, subject to specified conditions",
+   "url": "https://taxinformation.cbic.gov.in/"
+  },
+  {
+   "id": "44f6d9d9b222",
+   "source": "Customs",
+   "date": "2026-12-30",
+   "text": "Notification 43/2026-Customs: Seeks to implement the second tranche of tariff concessions under the India–United Kingdom Comprehensive Economic and Trade Agreement (CETA)",
+   "url": "https://taxinformation.cbic.gov.in/"
+  },
+  {
+   "id": "739b2de88133",
+   "source": "Customs",
+   "date": "2026-12-30",
+   "text": "Notification 44/2026-Customs: Seeks to implement the third tranche of tariff concessions under the India–EFTA Trade and Economic Partnership Agreement (TEPA) in respect of Iceland",
+   "url": "https://taxinformation.cbic.gov.in/"
+  },
+  {
+   "id": "b71543ffde0c",
+   "source": "Customs",
+   "date": "2026-12-30",
+   "text": "Notification 45/2026-Customs: Seeks to implement the third tranche of tariff concessions under the India–EFTA Trade and Economic Partnership Agreement (TEPA) in respect of Norway",
+   "url": "https://taxinformation.cbic.gov.in/"
+  },
+  {
+   "id": "e063dfbc3d9d",
+   "source": "Customs",
+   "date": "2026-12-30",
+   "text": "Notification 46/2026-Customs: Seeks to implement the third tranche of tariff concessions under the India–EFTA Trade and Economic Partnership Agreement (TEPA) in respect of Switzerland",
+   "url": "https://taxinformation.cbic.gov.in/"
   },
   {
    "id": "4054cefd0c09",
@@ -509,13 +579,6 @@
    "date": "2026-12-15",
    "text": "CBDT has rescinded Notification No. S.O. 96(E) dated 7 January 2009, vide Notification No. 165/2026 dated December 2026, while preserving actions taken or omitted before such rescission, with effect from the date of publication in the Official Gazette.",
    "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-165-2026.pdf##"
-  },
-  {
-   "id": "1502f492e6f0",
-   "source": "RBI",
-   "date": "2026-12-15",
-   "text": "Swap Facility for FCNR (B) Deposits",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0"
   },
   {
    "id": "7f0419a5199d",
@@ -938,13 +1001,6 @@
    "url": "https://irdai.gov.in/document-detail?documentId=9971295"
   },
   {
-   "id": "0aa80c0e93e0",
-   "source": "Customs",
-   "date": "2026-10-28",
-   "text": "Notification 34/2026-Customs: Seeks to amend notification No. 45/2025-Customs dated 24.10.2025",
-   "url": "https://taxinformation.cbic.gov.in/"
-  },
-  {
    "id": "0a7afc66b992",
    "source": "GST",
    "date": "2026-10-28",
@@ -1099,13 +1155,6 @@
    "url": "https://taxinformation.cbic.gov.in/"
   },
   {
-   "id": "9f962234a9be",
-   "source": "Customs",
-   "date": "2026-10-27",
-   "text": "Circular 46/2026: Anti-Dumping Duty on imports of \"Titanium Dioxide\" originating in or exported from China PR-Implementation.",
-   "url": "https://taxinformation.cbic.gov.in/"
-  },
-  {
    "id": "4ec1ca20b18e",
    "source": "IFSCA",
    "date": "2026-10-27",
@@ -1146,20 +1195,6 @@
    "date": "2026-10-26",
    "text": "Circular: Guidelines for the handling applications for GST registration – reg",
    "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=850da50e42b9c192894a42a7d2ca34ff&fileName=Circular_No_257_03_2026__1__20261104_1149.pdf&TitleName=Circular"
-  },
-  {
-   "id": "5a1dda1d8a4e",
-   "source": "Customs",
-   "date": "2026-10-22",
-   "text": "Notification 33/2026-Customs: Seeks to extend the validity of notification No. 30/2026-Customs from 31st October, 2026 to 31st December, 2026.",
-   "url": "https://taxinformation.cbic.gov.in/"
-  },
-  {
-   "id": "a9b6c22810a1",
-   "source": "Customs",
-   "date": "2026-10-16",
-   "text": "Notification 32/2026-Customs: Seeks to give effect to the first tranche of tariff concessions under India - New Zealand Free Trade Agreement.",
-   "url": "https://taxinformation.cbic.gov.in/"
   },
   {
    "id": "4d7a1589daac",
@@ -1211,13 +1246,6 @@
    "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-10/Notification-133-2026.pdf"
   },
   {
-   "id": "83cf80957ce7",
-   "source": "Customs",
-   "date": "2026-10-09",
-   "text": "Circular 45/2026: Clarification regarding scope of the term \"Power Bank\" under S.no. 325 of Table I of notification No. 45/2025-Customs dated 24.10.2025",
-   "url": "https://taxinformation.cbic.gov.in/"
-  },
-  {
    "id": "c072650163ad",
    "source": "ICAI",
    "date": "2026-10-09",
@@ -1267,13 +1295,6 @@
    "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-09/Circular-7-2026.pdf"
   },
   {
-   "id": "dfda9f78d813",
-   "source": "Customs",
-   "date": "2026-09-28",
-   "text": "Circular 44/2026: Establishment of a Special Notified Zone (SNZ) at Surat International Diatrade Centre (SIDC), 2nd Floor, Tower-B, Surat Diamond Bourse, Khajod, Surat.",
-   "url": "https://taxinformation.cbic.gov.in/"
-  },
-  {
    "id": "1f77b9320766",
    "source": "ICAI",
    "date": "2026-09-25",
@@ -1293,13 +1314,6 @@
    "date": "2026-09-24",
    "text": "CBDT has issued Notification No. 120/2026 extending the registration deadline for Registered Valuers and Authorised Income-tax Practitioners to 31 March 2027 and introducing revised Forms 169 and 171.",
    "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-09/Notification-no-120-2026.pdf"
-  },
-  {
-   "id": "b7ccdc10870d",
-   "source": "Income Tax",
-   "date": "2026-09-24",
-   "text": "CBDT has issued Notification No. 121/2026 extends TDS reporting requirements for non-resident property transactions and updates Forms 132 & 141.",
-   "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-09/Notification-no-121-2026.pdf"
   },
   {
    "id": "9f216dcc2126",
@@ -1517,20 +1531,6 @@
    "date": "2020-01-21",
    "text": "Implementation of Ind AS in the Insurance Sector., Jan 2020",
    "url": "https://irdai.gov.in/document-detail?documentId=848579"
-  },
-  {
-   "id": "2ce0bf6fd353",
-   "source": "IRDAI",
-   "date": "2019-10-17",
-   "text": "Master Circular on Insurance Advertisements, Oct 2019",
-   "url": "https://irdai.gov.in/document-detail?documentId=848566"
-  },
-  {
-   "id": "f66b4b2ae2ac",
-   "source": "IRDAI",
-   "date": "2019-08-15",
-   "text": "Guidelines on settlement of Life Insurance Claims to the victims of recent, Aug 2019",
-   "url": "https://irdai.gov.in/document-detail?documentId=822338"
   }
  ]
 }
