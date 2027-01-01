@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T23:40:25.839Z",
+ "checked": "2027-01-01T07:03:19.507Z",
  "sources": {
   "Income Tax": {
    "ok": true,
@@ -7,25 +7,19 @@
    "added": 0,
    "failures": 0
   },
-  "SEBI": {
-   "ok": true,
-   "found": 10,
-   "added": 0,
-   "failures": 0
+  "RBI": {
+   "ok": false,
+   "error": "https://www.rbi.org.in/notifications_rss.xml: HTTP 404",
+   "failures": 2
   },
   "ICAI": {
    "ok": false,
    "error": "ICAI: list not found",
-   "failures": 4
+   "failures": 5
   },
-  "RBI": {
-   "ok": false,
-   "error": "https://www.rbi.org.in/notifications_rss.xml: HTTP 404",
-   "failures": 1
-  },
-  "IBBI": {
+  "SEBI": {
    "ok": true,
-   "found": 7,
+   "found": 10,
    "added": 0,
    "failures": 0
   },
@@ -35,15 +29,21 @@
    "added": 0,
    "failures": 0
   },
-  "IFSCA": {
+  "IBBI": {
    "ok": true,
-   "found": 50,
+   "found": 7,
    "added": 0,
    "failures": 0
   },
   "IRDAI": {
    "ok": true,
    "found": 20,
+   "added": 0,
+   "failures": 0
+  },
+  "IFSCA": {
+   "ok": true,
+   "found": 50,
    "added": 0,
    "failures": 0
   },
